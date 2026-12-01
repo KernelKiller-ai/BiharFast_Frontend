@@ -60,21 +60,20 @@
   </header>
 
   <main>
-    <section class="hero page-width" aria-labelledby="hero-title">
+    <section class="hero hero-ambient page-width" aria-labelledby="hero-title">
       <div class="hero-layout">
         <div class="hero-copy">
           <p class="tagline-pill">100% CLIENT-SIDE • ZERO SERVER UPLOADS • WORKS OFFLINE</p>
           <h1 id="hero-title">Fast, Private File &amp; Image Utilities —<br><span class="text-gradient">Right in Your Browser.</span></h1>
-          <p class="hero-description">Compress images to exact KB limits, resize US/UK/EU &amp; Indian passport photos, convert JPGs to PDF under 200KB, and stamp name/date strips locally via WebAssembly &amp; Canvas. No accounts, no uploads.</p>
+          <p class="hero-description">Compress images to exact KB limits, format 54+ country passport photos, strip EXIF/GPS metadata, batch-ZIP files, and merge or compress PDFs locally via WebAssembly &amp; Canvas. No accounts, no uploads.</p>
           <div class="hero-cta-group">
             <a class="button button-primary hero-button" href="/tools/studio">Open Studio <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary hero-button" href="#idea-form">Request a Tool</a>
+            <a class="button button-secondary hero-button" href="#tool-hub">Explore 22+ Tools ↓</a>
           </div>
           <p class="hero-note">⚡ 100% Client-Side Engine: Your files never leave your phone or computer.</p>
         </div>
 
-        <!-- Local Browser Processing Architecture Card (Zero Server Upload) -->
-        <div class="local-process-card" role="region" aria-label="Local Browser Processing Flow">
+        <div class="local-process-card" role="region" aria-label="Local Browser Processing &amp; Live Compression Preview">
           <div class="process-card-header">
             <span class="pulse-chip green">
               <span class="pulse-dot"></span> In-Browser Engine
@@ -82,36 +81,44 @@
             <span class="privacy-metric">Server Upload: <strong>0 KB • 100% Private</strong></span>
           </div>
 
+          <div class="sim-preview-box">
+            <div class="sim-preview-row">
+              <div class="sim-metric">
+                <span class="sim-label">Original Camera Photo</span>
+                <strong class="sim-val before">2.40 MB</strong>
+              </div>
+              <span class="sim-arrow" aria-hidden="true">→</span>
+              <div class="sim-metric">
+                <span class="sim-label">Compliant Target Output</span>
+                <strong class="sim-val after">48 KB</strong>
+              </div>
+            </div>
+            <div class="sim-bar-track" aria-hidden="true"><div class="sim-bar-fill"></div></div>
+            <p class="sim-caption">98% Smaller • Local RAM • Binary-Search Canvas</p>
+          </div>
+
           <div class="process-flow">
             <div class="flow-step">
               <div class="step-icon">📁</div>
               <div class="step-details">
                 <span class="step-title">Your File</span>
-                <span class="step-sub">Select image or document on your local device</span>
+                <span class="step-sub">Select image or PDF on your local device</span>
               </div>
-            </div>
-
-            <div class="flow-arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </div>
 
             <div class="flow-step highlight">
               <div class="step-icon">⚡</div>
               <div class="step-details">
                 <span class="step-title">Local Browser Engine</span>
-                <span class="step-sub">WebAssembly, Canvas &amp; PDF.js execution</span>
+                <span class="step-sub">WebAssembly, HTML5 Canvas &amp; PDF.js</span>
               </div>
-            </div>
-
-            <div class="flow-arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </div>
 
             <div class="flow-step success">
               <div class="step-icon">✓</div>
               <div class="step-details">
                 <span class="step-title">Instant Download</span>
-                <span class="step-sub">Exact target KB &amp; compliant specs</span>
+                <span class="step-sub">Exact target KB &amp; zero cloud uploads</span>
               </div>
             </div>
           </div>
@@ -127,217 +134,203 @@
       </div>
     </section>
 
-    <!-- 5 Cornerstone Responsive Front-and-Center Utility Cards -->
-    <section class="utilities-grid-section page-width" aria-labelledby="utilities-heading">
-      <div class="section-header-compact">
-        <h2 id="utilities-heading" class="compact-title">Cornerstone Browser Utilities</h2>
-        <p class="compact-subtitle">Zero upload · 100% Free · Processed locally on your device via Canvas &amp; WebAssembly</p>
+    <section class="trust-strip" aria-label="BF Studio Guarantees">
+      <div class="trust-inner trust-inner-4 page-width">
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">⚡</span><span>22+ Free Browser Tools</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">🌍</span><span>54+ Country Passport Specs</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">🔒</span><span>0 KB Uploaded to Servers</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">✈️</span><span>100% Offline-Ready PWA</span></div>
+      </div>
+    </section>
+
+    <section class="utilities-grid-section page-width" id="tool-hub" aria-labelledby="utilities-heading">
+      <div class="hub-top-bar">
+        <div>
+          <h2 id="utilities-heading" class="compact-title">All-in-One Browser Tool Hub</h2>
+          <p class="compact-subtitle">Instant local processing · No sign-up · No watermarks</p>
+        </div>
+        <div class="hub-search-wrap">
+          <input type="search" id="hubSearchInput" class="input-text hub-search-input" placeholder="Search 22+ tools by size, country, or format... e.g., 50kb, US passport, EXIF, PDF, ZIP" aria-label="Search tools">
+          <kbd class="hub-kbd-hint" title="Press / to search">/</kbd>
+        </div>
       </div>
 
-      <div class="utilities-grid">
-        <a href="/tools/image-compressor-20kb" class="utility-card">
-          <div class="utility-card-icon icon-resizer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
-          </div>
+      <div class="hub-category-tabs" role="tablist" aria-label="Tool Categories">
+        <button type="button" class="preset-chip active" role="tab" aria-selected="true" data-cat="all">All Tools (22)</button>
+        <button type="button" class="preset-chip" role="tab" aria-selected="false" data-cat="kb">Exact-KB Compressors (10)</button>
+        <button type="button" class="preset-chip" role="tab" aria-selected="false" data-cat="passport">Passport &amp; Visa (5)</button>
+        <button type="button" class="preset-chip" role="tab" aria-selected="false" data-cat="batch">Batch, Privacy &amp; Formats (3)</button>
+        <button type="button" class="preset-chip" role="tab" aria-selected="false" data-cat="pdf">PDF &amp; Signature (4)</button>
+      </div>
+
+      <p id="hubResultCount" class="hub-result-count">Showing 23 tools</p>
+
+      <div class="utilities-grid" id="hubToolsGrid">
+        <a href="/tools/compress-image-to-10kb" class="utility-card" data-cat="kb" data-keywords="10kb compress signature thumbnail ultra light">
           <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Image KB Compressor</h3>
-              <span class="utility-tag">Fast</span>
-            </div>
-            <p>Compress JPG, PNG, and WebP to exact 20KB, 50KB, 100KB, or custom targets without blur.</p>
-            <span class="utility-link-label">Open Image Compressor →</span>
+            <div class="utility-card-header"><h3>Compress Image to 10 KB</h3><span class="utility-tag">10 KB</span></div>
+            <p>Ultra-light compression for signatures, thumbnails, and strict small-byte portals.</p>
+            <span class="utility-link-label">Open 10 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/image-compressor-20kb" class="utility-card" data-cat="kb" data-keywords="20kb compress photo size portal">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 20 KB</h3><span class="utility-tag">20 KB</span></div>
+            <p>Shrink JPG, PNG &amp; WebP strictly under 20 KB with safe minimum byte padding.</p>
+            <span class="utility-link-label">Open 20 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-30kb" class="utility-card" data-cat="kb" data-keywords="30kb compress id portal photo">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 30 KB</h3><span class="utility-tag">30 KB</span></div>
+            <p>Targeted compression for strict ID cards and online portal photo uploads.</p>
+            <span class="utility-link-label">Open 30 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-50kb" class="utility-card" data-cat="kb" data-keywords="50kb compress application profile photo">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 50 KB</h3><span class="utility-tag">50 KB</span></div>
+            <p>Standard application &amp; profile photo compression with sharp facial clarity.</p>
+            <span class="utility-link-label">Open 50 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-100kb" class="utility-card" data-cat="kb" data-keywords="100kb compress visa university kyc">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 100 KB</h3><span class="utility-tag">100 KB</span></div>
+            <p>Ideal for visa applications, university portals, and KYC document scans.</p>
+            <span class="utility-link-label">Open 100 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-150kb" class="utility-card" data-cat="kb" data-keywords="150kb compress document form high clarity">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 150 KB</h3><span class="utility-tag">150 KB</span></div>
+            <p>High-clarity document and form upload compression without visible blur.</p>
+            <span class="utility-link-label">Open 150 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-200kb" class="utility-card" data-cat="kb" data-keywords="200kb compress web portal photo">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 200 KB</h3><span class="utility-tag">200 KB</span></div>
+            <p>Multi-purpose web and government portal photo compressor under 200 KB.</p>
+            <span class="utility-link-label">Open 200 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-300kb" class="utility-card" data-cat="kb" data-keywords="300kb compress portfolio marketplace">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 300 KB</h3><span class="utility-tag">300 KB</span></div>
+            <p>Crisp portfolio and e-commerce marketplace listing photo optimization.</p>
+            <span class="utility-link-label">Open 300 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-500kb" class="utility-card" data-cat="kb" data-keywords="500kb compress blog product web">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 500 KB</h3><span class="utility-tag">500 KB</span></div>
+            <p>Fast web blog hero and product image optimization for Core Web Vitals.</p>
+            <span class="utility-link-label">Open 500 KB Tool →</span>
+          </div>
+        </a>
+        <a href="/tools/compress-image-to-1mb" class="utility-card" data-cat="kb" data-keywords="1mb 1024kb compress email print high resolution">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Compress Image to 1 MB</h3><span class="utility-tag">1 MB</span></div>
+            <p>High-resolution email attachment and print-ready web compression under 1 MB.</p>
+            <span class="utility-link-label">Open 1 MB Tool →</span>
           </div>
         </a>
 
-        <a href="/tools/passport-photo-maker" class="utility-card">
-          <div class="utility-card-icon icon-passport">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-          </div>
+        <a href="/tools/us-passport-photo-2x2" class="utility-card" data-cat="passport" data-keywords="us usa passport visa ds-160 uscis dv lottery 2x2 600x600">
           <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Passport &amp; Visa Photo Maker</h3>
-              <span class="utility-tag">Global</span>
-            </div>
-            <p>Standard presets for US (2×2 in / 600×600), UK/EU Schengen (35×45 mm), PAN Card, &amp; ID forms.</p>
-            <span class="utility-link-label">Make Passport Photo →</span>
+            <div class="utility-card-header"><h3>US Passport &amp; Visa (2×2 in)</h3><span class="utility-tag">2×2 in</span></div>
+            <p>Official 600×600 px square photo maker under 240 KB for DS-160 &amp; USCIS.</p>
+            <span class="utility-link-label">Format US 2×2 Photo →</span>
+          </div>
+        </a>
+        <a href="/tools/uk-schengen-passport-photo-35x45mm" class="utility-card" data-cat="passport" data-keywords="uk hmpo schengen eu europe germany france visa 35x45 mm 413x531">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>UK &amp; Schengen Photo (35×45 mm)</h3><span class="utility-tag">35×45 mm</span></div>
+            <p>Biometric 413×531 px portrait framing (70–80% face coverage) for UK &amp; EU.</p>
+            <span class="utility-link-label">Format 35×45 mm Photo →</span>
+          </div>
+        </a>
+        <a href="/tools/canada-pr-photo-50x70mm" class="utility-card" data-cat="passport" data-keywords="canada pr passport ircc express entry 50x70 mm 591x827">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Canada PR &amp; Passport (50×70 mm)</h3><span class="utility-tag">50×70 mm</span></div>
+            <p>IRCC Express Entry &amp; PR digital photo formatter (591×827 px, 60 KB–4 MB).</p>
+            <span class="utility-link-label">Format Canada Photo →</span>
+          </div>
+        </a>
+        <a href="/tools/australia-uae-passport-photo" class="utility-card" data-cat="passport" data-keywords="australia dfat uae dubai visa icp gdrfa 35x45 40x60">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Australia &amp; UAE Visa Photos</h3><span class="utility-tag">35×45 / 40×60</span></div>
+            <p>Switch between Australia DFAT (35×45 mm) and UAE / Dubai Visa (40×60 mm).</p>
+            <span class="utility-link-label">Format AU / UAE Photo →</span>
+          </div>
+        </a>
+        <a href="/tools/passport-photo-sizes-guide" class="utility-card" data-cat="passport" data-keywords="54 countries passport visa size directory guide mm pixels">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>54-Country Passport Size Guide</h3><span class="utility-tag">54+ Countries</span></div>
+            <p>Searchable dimensions, 300 DPI pixels, and KB rules for 54+ countries.</p>
+            <span class="utility-link-label">Browse Directory →</span>
           </div>
         </a>
 
-        <a href="/tools/jpg-to-pdf-200kb" class="utility-card">
-          <div class="utility-card-icon icon-pdf">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-          </div>
+        <a href="/tools/remove-exif-metadata" class="utility-card" data-cat="batch" data-keywords="exif gps metadata remover privacy strip location camera">
           <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>JPG to PDF Under 200KB</h3>
-              <span class="utility-tag">&lt;200 KB</span>
-            </div>
-            <p>Merge images into PDF and compress documents under 200KB offline, or extract PDF pages to JPG.</p>
+            <div class="utility-card-header"><h3>EXIF &amp; GPS Metadata Remover</h3><span class="utility-tag">Zero-Upload</span></div>
+            <p>Inspect and strip hidden GPS coordinates, camera model, and EXIF tags offline.</p>
+            <span class="utility-link-label">Clean Metadata →</span>
+          </div>
+        </a>
+        <a href="/tools/batch-image-compressor" class="utility-card" data-cat="batch" data-keywords="batch bulk image compressor zip 50 files">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Batch Image Compressor + ZIP</h3><span class="utility-tag">50 Files + ZIP</span></div>
+            <p>Compress up to 50 JPG, PNG &amp; WebP images at once and export a single ZIP.</p>
+            <span class="utility-link-label">Batch Compress →</span>
+          </div>
+        </a>
+        <a href="/tools/webp-png-jpg-converter" class="utility-card" data-cat="batch" data-keywords="webp png jpg svg avif heic format converter">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>WebP, PNG &amp; JPG Converter</h3><span class="utility-tag">Format</span></div>
+            <p>Convert WebP, PNG, JPG, SVG &amp; AVIF locally with quality and fill controls.</p>
+            <span class="utility-link-label">Convert Formats →</span>
+          </div>
+        </a>
+
+        <a href="/tools/transparent-signature-maker" class="utility-card" data-cat="pdf" data-keywords="transparent signature stamp cleaner png background remove">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>Transparent Signature Cleaner</h3><span class="utility-tag">PNG</span></div>
+            <p>Remove paper shadows from scanned signatures &amp; stamps into transparent PNGs.</p>
+            <span class="utility-link-label">Clean Signature →</span>
+          </div>
+        </a>
+        <a href="/tools/pdf-merge-split-compress" class="utility-card" data-cat="pdf" data-keywords="pdf merge split extract compress kb offline">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>PDF Merge, Split &amp; Compress</h3><span class="utility-tag">Merge/Split/KB</span></div>
+            <p>Combine PDFs, extract page ranges, and compress PDFs under target KB offline.</p>
+            <span class="utility-link-label">Open PDF Suite →</span>
+          </div>
+        </a>
+        <a href="/tools/jpg-to-pdf-200kb" class="utility-card" data-cat="pdf" data-keywords="jpg to pdf 200kb image to pdf document converter">
+          <div class="utility-card-content">
+            <div class="utility-card-header"><h3>JPG to PDF Under 200 KB</h3><span class="utility-tag">&lt;200 KB</span></div>
+            <p>Merge multiple document photos into A4 PDFs under 200 KB or extract to JPG.</p>
             <span class="utility-link-label">Convert to PDF →</span>
           </div>
         </a>
-
-        <a href="/tools/photo-name-date-stamp" class="utility-card">
-          <div class="utility-card-icon icon-namedate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-          </div>
+        <a href="/tools/photo-name-date-stamp" class="utility-card" data-cat="pdf" data-keywords="name date photo stamp dop strip passport">
           <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Photo Name &amp; Date Stamp</h3>
-              <span class="utility-tag">Compliant</span>
-            </div>
-            <p>Add official name and date of photo (DOP) strips for recruitment applications with 1-click download.</p>
+            <div class="utility-card-header"><h3>Photo Name &amp; Date Stamp</h3><span class="utility-tag">DOP Strip</span></div>
+            <p>Add clean uppercase Name and Date of Photo strips with 1-click 20–50 KB JPG.</p>
             <span class="utility-link-label">Add Name &amp; Date →</span>
           </div>
         </a>
 
-        <a href="/tools/studio" class="utility-card">
-          <div class="utility-card-icon icon-studio">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-          </div>
+        <a href="/tools/studio" class="utility-card" data-cat="passport" data-keywords="all in one studio touch up crop rotate flip brightness">
           <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>All-in-One Studio &amp; Touch-Up</h3>
-              <span class="utility-tag">Pro</span>
-            </div>
-            <p>Crop, rotate 90°, flip, adjust brightness, clean shadow off paper signatures, and edit documents in one place.</p>
+            <div class="utility-card-header"><h3>All-in-One BF Studio Workspace</h3><span class="utility-tag">Pro Suite</span></div>
+            <p>Full-featured Canvas editor with presets, crop, rotate, touch-up, and PDF tools.</p>
             <span class="utility-link-label">Launch Full Studio →</span>
           </div>
         </a>
-      
-        <a href="/tools/us-passport-photo-2x2" class="utility-card">
-          <div class="utility-card-icon icon-passport">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M7 21v-2a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v2"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>US Passport &amp; Visa (2×2 in)</h3>
-              <span class="utility-tag">600×600</span>
-            </div>
-            <p>Official 2×2 inch (600×600 px) DS-160, USCIS &amp; DV Lottery photo tool under 240 KB.</p>
-            <span class="utility-link-label">Format US 2×2 Photo →</span>
-          </div>
-        </a>
-
-        <a href="/tools/uk-schengen-passport-photo-35x45mm" class="utility-card">
-          <div class="utility-card-icon icon-passport">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M8 20v-2a4 4 0 0 1 8 0v2"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>UK &amp; Schengen Photo (35×45 mm)</h3>
-              <span class="utility-tag">HMPO / EU</span>
-            </div>
-            <p>Biometric 35×45 mm (413×531 px) British passport &amp; Schengen visa photo maker with 70–80% face framing.</p>
-            <span class="utility-link-label">Format 35×45 mm Photo →</span>
-          </div>
-        </a>
-      
-        <a href="/tools/canada-pr-photo-50x70mm" class="utility-card">
-          <div class="utility-card-icon icon-passport">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M8 20v-2a4 4 0 0 1 8 0v2"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Canada PR &amp; Passport (50×70 mm)</h3>
-              <span class="utility-tag">IRCC</span>
-            </div>
-            <p>Official 50×70 mm (591×827 px) Canada Express Entry &amp; PR digital photo tool (60 KB–4 MB).</p>
-            <span class="utility-link-label">Format Canada Photo →</span>
-          </div>
-        </a>
-
-        <a href="/tools/australia-uae-passport-photo" class="utility-card">
-          <div class="utility-card-icon icon-passport">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M8 20v-2a4 4 0 0 1 8 0v2"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Australia &amp; UAE Visa Photos</h3>
-              <span class="utility-tag">DFAT / ICP</span>
-            </div>
-            <p>Switch between Australia Passport (35×45 mm) &amp; UAE / Dubai Visa (40×60 mm) presets offline.</p>
-            <span class="utility-link-label">Format AU / UAE Photo →</span>
-          </div>
-        </a>
-
-        <a href="/tools/passport-photo-sizes-guide" class="utility-card">
-          <div class="utility-card-icon icon-studio">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>50+ Countries Photo Size Guide</h3>
-              <span class="utility-tag">Directory</span>
-            </div>
-            <p>Searchable dimensions, 300 DPI pixels, and KB rules for 50+ global passport &amp; visa standards.</p>
-            <span class="utility-link-label">Browse 50+ Countries →</span>
-          </div>
-        </a>
-
-        <a href="/tools/remove-exif-metadata" class="utility-card">
-          <div class="utility-card-icon icon-resizer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>EXIF &amp; GPS Metadata Remover</h3>
-              <span class="utility-tag">Privacy</span>
-            </div>
-            <p>Inspect and strip hidden GPS coordinates, camera model, and EXIF tags from photos offline.</p>
-            <span class="utility-link-label">Clean Photo Metadata →</span>
-          </div>
-        </a>
-
-        <a href="/tools/batch-image-compressor" class="utility-card">
-          <div class="utility-card-icon icon-resizer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>Batch Image Compressor + ZIP</h3>
-              <span class="utility-tag">50 Files</span>
-            </div>
-            <p>Compress up to 50 JPG, PNG &amp; WebP images to exact KB limits and download all as one ZIP.</p>
-            <span class="utility-link-label">Batch Compress →</span>
-          </div>
-        </a>
-
-        <a href="/tools/webp-png-jpg-converter" class="utility-card">
-          <div class="utility-card-icon icon-studio">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
-          </div>
-          <div class="utility-card-content">
-            <div class="utility-card-header">
-              <h3>WebP, PNG &amp; JPG Converter</h3>
-              <span class="utility-tag">Format</span>
-            </div>
-            <p>Convert WebP, PNG, JPG, SVG, and AVIF images locally with quality &amp; fill color controls.</p>
-            <span class="utility-link-label">Convert Formats →</span>
-          </div>
-        </a>
-      </div>
-
-      <div class="related-tools-box" style="margin-top:22px;">
-        <div class="related-tools-header">
-          <h3>Quick Exact-KB Compression Presets</h3>
-          <p>Jump straight to a pre-configured KB limit — 100% Client-Side</p>
-        </div>
-        <div class="related-tools-grid">
-          <a href="/tools/compress-image-to-50kb" class="related-tool-pill"><span>⚡</span><span>Compress to 50 KB</span></a>
-          <a href="/tools/compress-image-to-100kb" class="related-tool-pill"><span>⚡</span><span>Compress to 100 KB</span></a>
-          <a href="/tools/compress-image-to-200kb" class="related-tool-pill"><span>⚡</span><span>Compress to 200 KB</span></a>
-          <a href="/tools/compress-image-to-500kb" class="related-tool-pill"><span>⚡</span><span>Compress to 500 KB</span></a>
-          <a href="/tools/compress-image-to-1mb" class="related-tool-pill"><span>⚡</span><span>Compress to 1 MB</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="trust-strip" aria-label="BF Studio Guarantees">
-      <div class="trust-inner page-width">
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true">✦</span><span>100% Free &amp; Fast</span></div>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true">↗</span><span>Mobile-First Design</span></div>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true">🔒</span><span>100% Client-Side Privacy</span></div>
       </div>
     </section>
 
@@ -467,13 +460,13 @@
             </ul>
           </article>
 
-          <article class="roadmap-card is-upcoming">
-            <span class="roadmap-badge upcoming">UPCOMING • Q1 2027</span>
-            <h4>On-Device AI &amp; Next-Gen Formats</h4>
+          <article class="roadmap-card is-live">
+            <span class="roadmap-badge live">LIVE NOW • DEC 2026</span>
+            <h4>Transparent Signature &amp; PDF Suite</h4>
             <ul>
-              <li>On-Device Browser AI Background Remover (WebGPU/Wasm, zero server upload)</li>
-              <li>Client-Side PDF Merge, Split &amp; Redact Suite</li>
-              <li>HEIC, AVIF &amp; WebP Universal Converter</li>
+              <li>Transparent Signature &amp; Stamp Cleaner (PNG alpha export)</li>
+              <li>Client-Side PDF Merge, Split &amp; Target-KB Compress Suite</li>
+              <li>Universal WebP, PNG, JPG &amp; AVIF Format Converter</li>
             </ul>
           </article>
         </div>
@@ -576,6 +569,54 @@
       <p class="independent-note"><strong>Independent platform</strong> · 100% Client-Side Browser Utilities · Zero data stored.</p>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      const input = document.getElementById('hubSearchInput');
+      const tabs = document.querySelectorAll('.hub-category-tabs .preset-chip');
+      const cards = document.querySelectorAll('#hubToolsGrid .utility-card');
+      const countEl = document.getElementById('hubResultCount');
+      if (!input || !cards.length) return;
+
+      let activeCat = 'all';
+
+      function filterHub() {
+        const q = input.value.trim().toLowerCase();
+        let visible = 0;
+        cards.forEach((card) => {
+          const matchCat = activeCat === 'all' || card.dataset.cat === activeCat;
+          const hay = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+          const matchQ = !q || hay.includes(q);
+          const show = matchCat && matchQ;
+          card.hidden = !show;
+          if (show) visible++;
+        });
+        countEl.textContent = `Showing ${visible} tool${visible === 1 ? '' : 's'}`;
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          activeCat = tab.dataset.cat;
+          filterHub();
+        });
+      });
+
+      input.addEventListener('input', filterHub);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== input && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+          e.preventDefault();
+          input.focus();
+        } else if (e.key === 'Escape' && document.activeElement === input) {
+          input.value = '';
+          input.blur();
+          filterHub();
+        }
+      });
+    })();
+  </script>
 
   <!-- Service Worker Registration for 100% Offline Support -->
   <script>

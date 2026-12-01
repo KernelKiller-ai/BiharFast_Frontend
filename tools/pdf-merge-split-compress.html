@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="google-adsense-account" content="ca-pub-2133187047291443">
+  <meta name="description" content="Merge multiple PDFs, split or extract specific PDF pages, and compress PDF files to 100KB, 200KB, 500KB, or 1MB 100% locally in your browser. Zero server uploads.">
+  <meta name="keywords" content="merge pdf offline, split pdf pages free, compress pdf to 200kb, extract pdf pages no upload, client side pdf editor">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BF Studio by BiharFast">
+  <meta property="og:title" content="PDF Merge, Split &amp; Compress Suite (100% Client-Side)">
+  <meta property="og:description" content="Combine PDFs, extract page ranges, and compress PDF documents under target KB limits locally in your browser.">
+  <meta property="og:url" content="https://www.biharfast.in/tools/pdf-merge-split-compress">
+  <meta property="og:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDF Merge, Split &amp; Compress Suite — BF Studio">
+  <meta name="twitter:description" content="Merge, split, and compress PDF documents offline in your browser with zero uploads.">
+  <meta name="twitter:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <title>Merge, Split &amp; Compress PDF Online Free (Zero Server Uploads)</title>
+  <link rel="canonical" href="https://www.biharfast.in/tools/pdf-merge-split-compress">
+  <link rel="alternate" hreflang="en" href="https://www.biharfast.in/tools/pdf-merge-split-compress">
+  <link rel="alternate" hreflang="x-default" href="https://www.biharfast.in/tools/pdf-merge-split-compress">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/studio.css">
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/pdf-lib.min.js"></script>
+  <script src="../assets/js/pdf.min.js"></script>
+  <script type="module" src="../assets/js/pdf-suite.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BF Studio - PDF Merge, Split & Compress Suite",
+        "url": "https://www.biharfast.in/tools/pdf-merge-split-compress",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "100% client-side PDF toolkit to merge multiple PDFs, extract page ranges, and compress PDFs to target KB limits offline.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does BF Studio merge and split PDFs without uploading them?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BF Studio uses a local WebAssembly/JavaScript pdf-lib and PDF.js engine bundled directly in your browser. Your confidential contracts, bank statements, and IDs never leave your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compress a multi-page PDF under 200 KB or 500 KB?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Switch to the Compress PDF tab, select a target size pill (100 KB, 200 KB, 500 KB, or 1 MB), and BF Studio calibrates page rendering DPI and JPEG quality automatically."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="studio-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="BF Studio home">
+        <span class="brand-mark">
+          <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+          <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+        </span>
+        <span class="brand-text">BF<span class="brand-name-accent">Studio</span><small class="brand-in"> by BiharFast</small></span>
+      </a>
+
+      <div class="header-offline-pill" id="headerOfflineBadge" title="BF Studio is 100% cached &amp; works offline without internet">
+        <span class="offline-pulse-dot"></span>
+        <span class="offline-text" id="headerOfflineText">Offline Ready</span>
+      </div>
+
+      <button class="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-primary-nav>
+        <a href="/">Home</a>
+        <a href="/tools/studio" style="color: var(--cyan); font-weight: 750;">Studio (Tools)</a>
+        <a href="/#mission">Mission</a>
+        <a class="nav-cta" href="/#idea-form">Idea Box <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-hero page-width">
+      <div class="studio-badge">
+        <span class="badge-dot"></span>
+        <span>100% CLIENT-SIDE • ZERO SERVER UPLOADS • WORKS OFFLINE</span>
+      </div>
+      <h1>PDF Merge, Split <span class="text-gradient">&amp; Compress Suite</span></h1>
+      <p>Combine multiple PDFs, extract exact page ranges, and compress PDF documents to 100 KB, 200 KB, 500 KB, or 1 MB locally in your browser.</p>
+    </section>
+
+    <section class="page-width" style="padding-bottom: 24px;" aria-label="PDF Suite Workspace">
+      <div class="workspace-card" style="padding: 24px;">
+        <div class="tabs-nav" role="tablist" aria-label="PDF Suite Modes" style="margin-bottom:22px;">
+          <button type="button" class="tab-btn pdf-suite-tab active" role="tab" aria-selected="true" data-target="paneMerge">📑 Merge PDFs</button>
+          <button type="button" class="tab-btn pdf-suite-tab" role="tab" aria-selected="false" data-target="paneSplit">✂️ Split / Extract Pages</button>
+          <button type="button" class="tab-btn pdf-suite-tab" role="tab" aria-selected="false" data-target="paneCompress">⚡ Compress PDF to KB</button>
+        </div>
+
+        <!-- Mode 1: Merge PDFs -->
+        <div id="paneMerge" class="pdf-suite-pane">
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:16px;">
+            <input type="file" id="mergePdfInput" class="visually-hidden" multiple accept="application/pdf,.pdf">
+            <button type="button" class="btn-secondary" id="mergeAddBtn">+ Add PDF Files</button>
+            <button type="button" class="btn-primary" id="mergeRunBtn" disabled>↓ Merge &amp; Download PDF</button>
+          </div>
+          <div id="mergeFileList" style="display:flex; flex-direction:column; gap:10px; margin-bottom:14px;"></div>
+          <p id="mergeStatus" style="margin:0; font-size:0.86rem; color:var(--cyan);"></p>
+        </div>
+
+        <!-- Mode 2: Split / Extract -->
+        <div id="paneSplit" class="pdf-suite-pane" hidden>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:16px;">
+            <input type="file" id="splitPdfInput" class="visually-hidden" accept="application/pdf,.pdf">
+            <button type="button" class="btn-secondary" id="splitChooseBtn">📂 Choose PDF File</button>
+            <span id="splitFileInfo" style="font-size:0.86rem; color:var(--muted);">No PDF selected</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; align-items:end; margin-bottom:14px;">
+            <div>
+              <label class="field-sublabel" for="splitRangeInput">Pages to Extract (e.g., 1-3, 5)</label>
+              <input type="text" class="input-text" id="splitRangeInput" placeholder="e.g. 1-3, 5">
+            </div>
+            <div>
+              <button type="button" class="btn-primary" id="splitRunBtn" disabled>↓ Extract &amp; Download PDF</button>
+            </div>
+          </div>
+          <p id="splitStatus" style="margin:0; font-size:0.86rem; color:var(--cyan);"></p>
+        </div>
+
+        <!-- Mode 3: Compress PDF -->
+        <div id="paneCompress" class="pdf-suite-pane" hidden>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:16px;">
+            <input type="file" id="compPdfInput" class="visually-hidden" accept="application/pdf,.pdf">
+            <button type="button" class="btn-secondary" id="compChooseBtn">📂 Choose PDF File</button>
+            <span id="compFileInfo" style="font-size:0.86rem; color:var(--muted);">No PDF selected</span>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; align-items:end; margin-bottom:14px;">
+            <div>
+              <span class="control-label">Target PDF Limit</span>
+              <div class="presets-grid" id="compPresetPills">
+                <button type="button" class="preset-chip" data-kb="100">100 KB</button>
+                <button type="button" class="preset-chip active" data-kb="200">200 KB</button>
+                <button type="button" class="preset-chip" data-kb="500">500 KB</button>
+                <button type="button" class="preset-chip" data-kb="1024">1 MB</button>
+              </div>
+            </div>
+            <div>
+              <label class="field-sublabel" for="compTargetKb">Custom Max KB</label>
+              <input type="number" class="input-text" id="compTargetKb" min="30" max="5120" value="200">
+            </div>
+            <div>
+              <button type="button" class="btn-primary" id="compRunBtn" disabled>⚡ Compress &amp; Download PDF</button>
+            </div>
+          </div>
+          <p id="compStatus" style="margin:0; font-size:0.86rem; color:var(--cyan);"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-guide-section page-width" aria-labelledby="guide-heading">
+      <div class="guide-block">
+        <h2 id="guide-heading" class="guide-heading">Private In-Browser PDF Manipulation (Zero Cloud Uploads)</h2>
+        <p class="guide-lead">Most online PDF editors require uploading sensitive contracts, tax forms, ID scans, and academic transcripts to remote servers. BF Studio runs `pdf-lib` and `PDF.js` directly inside your browser—allowing you to merge, extract pages, and compress PDFs offline with complete confidentiality.</p>
+      </div>
+
+      <div class="guide-block">
+        <h3 class="guide-heading">PDF Suite FAQs</h3>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <h4 class="faq-question">Does merging or splitting PDFs reduce text sharpness?</h4>
+            <div class="faq-answer">
+              <p>No. Merging and splitting copy raw PDF vector pages directly via <code>pdf-lib</code> without rasterizing or altering fonts.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-question">How does PDF compression hit exact KB targets like 200 KB?</h4>
+            <div class="faq-answer">
+              <p>In Compress mode, pages are rendered locally via <code>PDF.js</code> and iteratively calibrated across DPI scale and JPEG quality until the compiled PDF meets your target KB limit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="related-tools-box">
+        <div class="related-tools-header">
+          <h3>Related BF Studio Utilities</h3>
+          <p>100% Client-Side · Zero Server Uploads · Works Offline</p>
+        </div>
+        <div class="related-tools-grid">
+          <a href="/tools/jpg-to-pdf-200kb" class="related-tool-pill"><span>📄</span><span>JPG to PDF Under 200KB</span></a>
+          <a href="/tools/transparent-signature-maker" class="related-tool-pill"><span>✍️</span><span>Transparent Signature Cleaner</span></a>
+          <a href="/tools/batch-image-compressor" class="related-tool-pill"><span>📦</span><span>Batch Image Compressor + ZIP</span></a>
+          <a href="/tools/studio" class="related-tool-pill"><span>🎨</span><span>All-in-One Studio</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-column">
+        <a class="brand footer-brand" href="/" aria-label="BF Studio home">
+          <span class="brand-mark">
+            <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+            <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+          </span>
+          <span>BF<span class="brand-name-accent">Studio</span><small class="brand-in"> by BiharFast</small></span>
+        </a>
+        <p class="footer-summary">Fast, private client-side file and image utilities. Processed locally in your browser with zero cloud uploads.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/916200554191" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          <a href="mailto:devanuragai@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>Quick Links</h2>
+        <nav class="footer-links" aria-label="Quick Links">
+          <a href="/">Home</a>
+          <a href="/tools/studio">Studio Tool</a>
+          <a href="/pages/about">About Us</a>
+          <a href="/pages/contact">Contact Us</a>
+          <a href="/#idea-form">Submit Idea</a>
+        </nav>
+      </div>
+      <div class="footer-column">
+        <h2>Legal &amp; Compliance</h2>
+        <nav class="footer-links" aria-label="Legal and Compliance">
+          <a href="/pages/privacy-policy">Privacy Policy</a>
+          <a href="/pages/disclaimer">Disclaimer</a>
+          <a href="/pages/terms">Terms of Use</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom page-width">
+      <p>© 2026 BF Studio · Powered by BiharFast (biharfast.in) · <em>Built in India for the World</em></p>
+      <p class="independent-note"><strong>Independent platform</strong> · Client-side browser processing · Zero data stored.</p>
+    </div>
+  </footer>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
