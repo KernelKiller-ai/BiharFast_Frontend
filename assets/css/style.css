@@ -981,6 +981,195 @@ h1, h2, h3, p { margin-top: 0; }
   color: var(--green);
 }
 
+/* Engineering Mission & Public Product Roadmap */
+.mission-section {
+  padding-block: 64px 36px;
+}
+
+.mission-header {
+  max-width: 760px;
+  margin-bottom: 32px;
+}
+
+.mission-header h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #f8fafc;
+  margin: 8px 0 12px;
+}
+
+.mission-lead {
+  font-size: 0.98rem;
+  color: #94a3b8;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 48px;
+}
+
+.mission-pillar-card {
+  background: #0b1622;
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.pillar-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+
+.pillar-icon.emerald {
+  background: rgba(52, 211, 153, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.32);
+}
+
+.pillar-icon.cyan {
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+}
+
+.pillar-icon.purple {
+  background: rgba(167, 139, 250, 0.14);
+  border: 1px solid rgba(167, 139, 250, 0.32);
+}
+
+.mission-pillar-card h3 {
+  font-size: 1.06rem;
+  font-weight: 750;
+  color: #f1f5fb;
+  margin: 0 0 8px;
+}
+
+.mission-pillar-card p {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.roadmap-block {
+  background: #060d14;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 32px 26px;
+}
+
+.roadmap-header {
+  margin-bottom: 22px;
+}
+
+.roadmap-header h3 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #f8fafc;
+  margin: 6px 0 0;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.roadmap-card {
+  background: #0b1622;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 20px 18px;
+}
+
+.roadmap-card.is-live {
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+.roadmap-card.is-progress {
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.roadmap-card.is-upcoming {
+  border-color: rgba(167, 139, 250, 0.3);
+}
+
+.roadmap-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.roadmap-badge.live {
+  background: rgba(52, 211, 153, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.roadmap-badge.progress {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.roadmap-badge.upcoming {
+  background: rgba(167, 139, 250, 0.14);
+  color: #c4b5fd;
+  border: 1px solid rgba(167, 139, 250, 0.35);
+}
+
+.roadmap-card h4 {
+  font-size: 1.02rem;
+  font-weight: 750;
+  color: #f1f5fb;
+  margin: 0 0 10px;
+}
+
+.roadmap-card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+.roadmap-card li + li {
+  margin-top: 6px;
+}
+
+.roadmap-cta-strip {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.roadmap-cta-strip p {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 650;
+  color: #e2e8f0;
+}
+
 @media (max-width: 860px) {
   .studio-feature-card {
     grid-template-columns: 1fr;
