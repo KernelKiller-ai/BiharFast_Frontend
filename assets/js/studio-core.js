@@ -1424,7 +1424,8 @@ export function initStudio() {
   }
 
   // Set default preset on startup
-  applyPreset('bpsc-photo');
+  const defaultPreset = document.body.dataset.defaultPreset || 'bpsc-photo';
+  applyPreset(defaultPreset);
 }
 
 /**
