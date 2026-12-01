@@ -1451,6 +1451,26 @@ export function initStudio() {
   // Set default preset on startup
   const defaultPreset = document.body.dataset.defaultPreset || 'bpsc-photo';
   applyPreset(defaultPreset);
+
+  const defaultTargetKb = parseInt(document.body.dataset.defaultTargetKb || '', 10);
+  if (defaultTargetKb > 0) {
+    state.activePresetKey = 'custom';
+    state.minKB = Math.max(5, Math.min(20, Math.floor(defaultTargetKb * 0.4)));
+    state.maxKB = defaultTargetKb;
+    if (elements.minKbInput) elements.minKbInput.value = state.minKB;
+    if (elements.maxKbInput) elements.maxKbInput.value = state.maxKB;
+    if (elements.maxKbSlider) {
+      elements.maxKbSlider.max = Math.max(500, state.maxKB);
+      elements.maxKbSlider.value = state.maxKB;
+    }
+    if (elements.examPresetsGrid) {
+      elements.examPresetsGrid.querySelectorAll('.preset-chip').forEach((chip) => {
+        chip.classList.toggle('active', chip.getAttribute('data-preset') === 'custom');
+      });
+    }
+    updateKbRangeDisplay();
+    updateStatusBadges();
+  }
 }
 
 /**

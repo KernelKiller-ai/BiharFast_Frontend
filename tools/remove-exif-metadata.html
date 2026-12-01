@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="google-adsense-account" content="ca-pub-2133187047291443">
+  <meta name="description" content="Inspect and remove hidden EXIF, GPS location, camera model, and XMP metadata from JPG, PNG & WebP photos 100% locally in your browser. Zero server uploads.">
+  <meta name="keywords" content="remove exif metadata, strip gps from photo, exif remover online free, delete photo metadata no upload, privacy photo cleaner">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BF Studio by BiharFast">
+  <meta property="og:title" content="One-Click EXIF &amp; GPS Metadata Remover (100% Private, No Upload)">
+  <meta property="og:description" content="Inspect and strip hidden GPS coordinates, camera info, and EXIF metadata from photos locally in your browser.">
+  <meta property="og:url" content="https://www.biharfast.in/tools/remove-exif-metadata">
+  <meta property="og:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="One-Click EXIF &amp; GPS Metadata Remover — BF Studio">
+  <meta name="twitter:description" content="Strip hidden GPS location, camera model, and EXIF tags from JPG, PNG, and WebP photos offline.">
+  <meta name="twitter:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <title>Remove EXIF &amp; GPS Metadata From Photos Online Free (No Upload)</title>
+  <link rel="canonical" href="https://www.biharfast.in/tools/remove-exif-metadata">
+  <link rel="alternate" hreflang="en" href="https://www.biharfast.in/tools/remove-exif-metadata">
+  <link rel="alternate" hreflang="x-default" href="https://www.biharfast.in/tools/remove-exif-metadata">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/studio.css">
+  <script src="../assets/js/main.js" defer></script>
+  <script type="module" src="../assets/js/exif-cleaner.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BF Studio - EXIF & GPS Metadata Remover",
+        "url": "https://www.biharfast.in/tools/remove-exif-metadata",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "100% client-side EXIF, GPS, XMP, and IPTC metadata inspector and stripper using HTML5 Canvas.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does BF Studio remove EXIF and GPS metadata without uploading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BF Studio parses the binary EXIF/XMP header locally in JavaScript, then draws only the raw pixel data onto an HTML5 Canvas and re-encodes a fresh JPG, PNG, or WebP file—stripping 100% of GPS coordinates, camera serial tags, and timestamps without touching any server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does stripping EXIF metadata reduce image quality?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No visible quality is lost. Pixel dimensions stay identical and our encoder uses high-quality settings (94% for JPEG/WebP, lossless for PNG)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="studio-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="BF Studio home">
+        <span class="brand-mark">
+          <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+          <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+        </span>
+        <span class="brand-text">BF<span class="brand-name-accent">Studio</span><small class="brand-in"> by BiharFast</small></span>
+      </a>
+
+      <div class="header-offline-pill" id="headerOfflineBadge" title="BF Studio is 100% cached &amp; works offline without internet">
+        <span class="offline-pulse-dot"></span>
+        <span class="offline-text" id="headerOfflineText">Offline Ready</span>
+      </div>
+
+      <button class="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-primary-nav>
+        <a href="/">Home</a>
+        <a href="/tools/studio" style="color: var(--cyan); font-weight: 750;">Studio (Tools)</a>
+        <a href="/#mission">Mission</a>
+        <a class="nav-cta" href="/#idea-form">Idea Box <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-hero page-width">
+      <div class="studio-badge">
+        <span class="badge-dot"></span>
+        <span>100% CLIENT-SIDE • ZERO SERVER UPLOADS • WORKS OFFLINE</span>
+      </div>
+      <h1>One-Click EXIF &amp; GPS <span class="text-gradient">Metadata Remover</span></h1>
+      <p>Inspect hidden GPS coordinates, camera model, timestamps, and XMP tags embedded in your photos—then strip 100% of metadata locally in your browser.</p>
+    </section>
+
+    <section class="page-width" style="padding-bottom: 24px;" aria-label="EXIF Metadata Cleaner">
+      <div class="workspace-card" style="padding: 24px;">
+        <div class="dropzone-overlay" id="exifDropzone" role="button" tabindex="0" aria-label="Drop image to inspect and clean EXIF metadata" style="position:relative; min-height:240px;">
+          <div class="dropzone-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+          </div>
+          <h2 class="dropzone-title">Drag &amp; Drop Photo to Inspect &amp; Strip Metadata</h2>
+          <p class="dropzone-subtitle">Supports JPG / JPEG, PNG, and WebP — 100% local browser processing</p>
+          <input type="file" id="exifFileInput" class="visually-hidden" accept="image/jpeg,image/png,image/webp">
+        </div>
+
+        <div id="exifResultsBox" hidden>
+          <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; margin-bottom:20px;">
+            <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+              <span class="status-badge badge-limit" id="exifBeforeBadge">Checking…</span>
+              <span class="status-badge badge-offline" id="exifAfterBadge">0 Metadata Tags Remaining ✓</span>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="btn-secondary" id="exifResetBtn">Clean Another Photo</button>
+              <button type="button" class="btn-primary" id="exifDownloadBtn" disabled>↓ Download Clean Image</button>
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:20px; align-items:start;">
+            <div style="background:rgba(15,23,42,0.7); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:14px; text-align:center;">
+              <img id="exifPreviewImg" alt="Cleaned image preview" style="max-width:100%; max-height:260px; border-radius:8px;">
+              <div style="display:flex; justify-content:space-around; margin-top:12px; font-size:0.84rem; color:var(--muted);">
+                <span>Original: <strong id="exifOrigSize" style="color:var(--ink);">0 KB</strong></span>
+                <span>Clean Output: <strong id="exifCleanSize" style="color:var(--green);">0 KB</strong></span>
+              </div>
+            </div>
+
+            <div class="spec-table-container">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th>Detected Tag</th>
+                    <th>Original Value</th>
+                    <th>Status After Clean</th>
+                  </tr>
+                </thead>
+                <tbody id="exifTagsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-guide-section page-width" aria-labelledby="guide-heading">
+      <div class="guide-block">
+        <h2 id="guide-heading" class="guide-heading">Why Strip EXIF &amp; GPS Metadata Before Sharing Photos?</h2>
+        <p class="guide-lead">Modern smartphones and digital cameras automatically embed invisible metadata inside every JPEG, PNG, and WebP file. This hidden header often contains your exact home or workplace GPS latitude/longitude coordinates, device make/model, software version, and exact capture timestamp. Removing metadata before posting online or submitting forms protects your physical location privacy.</p>
+      </div>
+
+      <div class="guide-block">
+        <h3 class="guide-heading">EXIF &amp; GPS Metadata Remover FAQs</h3>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <h4 class="faq-question">How does BF Studio remove EXIF and GPS metadata without uploading?</h4>
+            <div class="faq-answer">
+              <p>Our lightweight binary parser reads EXIF, GPS, XMP, and IPTC headers directly in your browser. Then HTML5 Canvas re-encodes only the visible pixel matrix into a brand-new file with 0 metadata tags remaining.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-question">Does removing EXIF data change image dimensions?</h4>
+            <div class="faq-answer">
+              <p>No. Your clean downloaded image keeps the exact original width and height in pixels.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-question">Can I use this tool offline?</h4>
+            <div class="faq-answer">
+              <p>Yes. Like all BF Studio utilities, it is cached by our Service Worker and works completely offline.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="related-tools-box">
+        <div class="related-tools-header">
+          <h3>Related BF Studio Utilities</h3>
+          <p>100% Client-Side · Zero Server Uploads · Works Offline</p>
+        </div>
+        <div class="related-tools-grid">
+          <a href="/tools/compress-image-to-50kb" class="related-tool-pill"><span>⚡</span><span>Compress to 50 KB</span></a>
+          <a href="/tools/compress-image-to-100kb" class="related-tool-pill"><span>⚡</span><span>Compress to 100 KB</span></a>
+          <a href="/tools/passport-photo-maker" class="related-tool-pill"><span>🛂</span><span>Passport Photo Maker</span></a>
+          <a href="/tools/studio" class="related-tool-pill"><span>🎨</span><span>All-in-One Studio</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-column">
+        <a class="brand footer-brand" href="/" aria-label="BF Studio home">
+          <span class="brand-mark">
+            <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+            <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+          </span>
+          <span>BF<span class="brand-name-accent">Studio</span><small>.in</small></span>
+        </a>
+        <p class="footer-summary">Fast, private client-side file and image utilities. Processed locally in your browser with zero cloud uploads.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/916200554191" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          <a href="mailto:devanuragai@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>Quick Links</h2>
+        <nav class="footer-links" aria-label="Quick Links">
+          <a href="/">Home</a>
+          <a href="/tools/studio">Studio Tool</a>
+          <a href="/pages/about">About Us</a>
+          <a href="/pages/contact">Contact Us</a>
+          <a href="/#idea-form">Submit Idea</a>
+        </nav>
+      </div>
+      <div class="footer-column">
+        <h2>Legal &amp; Compliance</h2>
+        <nav class="footer-links" aria-label="Legal and Compliance">
+          <a href="/pages/privacy-policy">Privacy Policy</a>
+          <a href="/pages/disclaimer">Disclaimer</a>
+          <a href="/pages/terms">Terms of Use</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom page-width">
+      <p>© 2026 BF Studio · Powered by BiharFast (biharfast.in) · <em>Built in India for the World</em></p>
+      <p class="independent-note"><strong>Independent platform</strong> · Client-side browser processing · Zero data stored.</p>
+    </div>
+  </footer>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
