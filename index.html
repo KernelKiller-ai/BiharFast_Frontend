@@ -60,7 +60,7 @@
   </header>
 
   <main>
-    <section class="hero page-width" id="mission" aria-labelledby="hero-title">
+    <section class="hero page-width" aria-labelledby="hero-title">
       <div class="hero-layout">
         <div class="hero-copy">
           <p class="tagline-pill">100% CLIENT-SIDE • ZERO SERVER UPLOADS • WORKS OFFLINE</p>
@@ -352,8 +352,84 @@
       </div>
     </section>
 
+    <!-- Engineering Mission & Public Product Roadmap -->
+    <section class="mission-section page-width" id="mission" aria-labelledby="mission-title">
+      <div class="mission-header">
+        <p class="eyebrow">OUR ENGINEERING MISSION</p>
+        <h2 id="mission-title">Built for Privacy, Precision &amp; <span class="text-gradient">Zero Server Uploads</span></h2>
+        <p class="mission-lead">Every utility on BF Studio is engineered from the ground up to run strictly inside your browser—protecting sensitive personal photos and documents while hitting exact global portal specifications.</p>
+      </div>
+
+      <!-- Part A: 3 Core Engineering Pillars -->
+      <div class="mission-grid">
+        <article class="mission-pillar-card">
+          <div class="pillar-icon emerald" aria-hidden="true">🔒</div>
+          <h3>Zero-Upload Privacy by Architecture</h3>
+          <p>Every image and PDF stays strictly inside your device's browser RAM—never uploaded, logged, or stored on external servers.</p>
+        </article>
+
+        <article class="mission-pillar-card">
+          <div class="pillar-icon cyan" aria-hidden="true">🎯</div>
+          <h3>Pixel &amp; Kilobyte Precision</h3>
+          <p>Built for strict global portal limits—from <code>10 KB</code>–<code>500 KB</code> file size targets to official <code>54+</code> country passport &amp; visa specifications.</p>
+        </article>
+
+        <article class="mission-pillar-card">
+          <div class="pillar-icon purple" aria-hidden="true">⚡</div>
+          <h3>Offline-Ready WebAssembly Speed</h3>
+          <p>Engineered to load in milliseconds and run offline via Service Workers without accounts, watermarks, or paywalls.</p>
+        </article>
+      </div>
+
+      <!-- Part B: Public Product Roadmap -->
+      <div class="roadmap-block">
+        <div class="roadmap-header">
+          <p class="eyebrow">PUBLIC PRODUCT ROADMAP</p>
+          <h3>Where We Are Going Next</h3>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card is-live">
+            <span class="roadmap-badge live">LIVE NOW • v2.0</span>
+            <h4>Core Image, Passport &amp; PDF Suite</h4>
+            <ul>
+              <li>Exact-KB Compressor (10 KB to 4 MB binary search)</li>
+              <li>US, UK, Schengen, Canada, Australia &amp; UAE Passport Makers</li>
+              <li>54-Country Passport &amp; Visa Photo Size Directory</li>
+              <li>JPG-to-PDF (&lt;200 KB) &amp; Name/Date Stamp Tool</li>
+            </ul>
+          </article>
+
+          <article class="roadmap-card is-progress">
+            <span class="roadmap-badge progress">IN PROGRESS • DEC 2026</span>
+            <h4>Batch Processing &amp; Privacy Cleaning</h4>
+            <ul>
+              <li>Dedicated Exact-KB Pages (<code>10 KB</code> to <code>1 MB</code>)</li>
+              <li>One-Click EXIF &amp; GPS Metadata Remover</li>
+              <li>Multi-File Batch ZIP Compression</li>
+            </ul>
+          </article>
+
+          <article class="roadmap-card is-upcoming">
+            <span class="roadmap-badge upcoming">UPCOMING • Q1 2027</span>
+            <h4>On-Device AI &amp; Next-Gen Formats</h4>
+            <ul>
+              <li>On-Device Browser AI Background Remover (WebGPU/Wasm, zero server upload)</li>
+              <li>Client-Side PDF Merge, Split &amp; Redact Suite</li>
+              <li>HEIC, AVIF &amp; WebP Universal Converter</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="roadmap-cta-strip">
+          <p>Have a workflow or tool you want us to prioritize?</p>
+          <a class="button button-primary" href="#idea-box">Request a Tool in Idea Box <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="idea-section" id="idea-form" aria-labelledby="idea-title">
-      <div class="page-width idea-layout">
+      <div class="page-width idea-layout" id="idea-box">
         <div class="section-intro">
           <p class="eyebrow">YOUR VOICE, NEXT TOOL</p>
           <h2 id="idea-title">Tell us what tool<br><span class="text-gradient">would help you most</span></h2>
