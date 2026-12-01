@@ -71,6 +71,39 @@ export const EXAM_PRESETS = {
     cropRatio: '3.5:4.5',
     filenamePrefix: 'uk_eu_passport_photo'
   },
+  'canada-passport': {
+    name: 'Canada Passport / PR (50×70 mm)',
+    width: 591,
+    height: 827,
+    minKB: 60,
+    maxKB: 4000,
+    mimeType: 'image/jpeg',
+    enableNameDate: false,
+    cropRatio: '5:7',
+    filenamePrefix: 'canada_pr_passport_50x70mm'
+  },
+  'australia-passport': {
+    name: 'Australia Passport (35×45 mm)',
+    width: 413,
+    height: 531,
+    minKB: 70,
+    maxKB: 500,
+    mimeType: 'image/jpeg',
+    enableNameDate: false,
+    cropRatio: '3.5:4.5',
+    filenamePrefix: 'australia_passport_35x45mm'
+  },
+  'uae-visa': {
+    name: 'UAE / Dubai Visa (40×60 mm)',
+    width: 472,
+    height: 709,
+    minKB: 20,
+    maxKB: 300,
+    mimeType: 'image/jpeg',
+    enableNameDate: false,
+    cropRatio: '2:3',
+    filenamePrefix: 'uae_visa_photo_40x60mm'
+  },
   'ssc-upsc': {
     name: 'SSC / UPSC / Railway (20-50 KB)',
     width: 350,
@@ -450,34 +483,20 @@ export function renderCanvas() {
   let sw = origW;
   let sh = origH;
 
-  if (state.cropRatio === '1:1') {
-    const size = Math.min(origW, origH);
-    sw = size;
-    sh = size;
-    sx = Math.round((origW - size) / 2);
-    sy = Math.round((origH - size) / 2);
-  } else if (state.cropRatio === '3.5:4.5') {
-    const r = 3.5 / 4.5;
-    if (origW / origH > r) {
-      sh = origH;
-      sw = Math.round(origH * r);
-    } else {
-      sw = origW;
-      sh = Math.round(origW / r);
+  if (state.cropRatio && state.cropRatio !== 'free' && state.cropRatio.includes(':')) {
+    const [rw, rh] = state.cropRatio.split(':').map(Number);
+    if (rw > 0 && rh > 0) {
+      const r = rw / rh;
+      if (origW / origH > r) {
+        sh = origH;
+        sw = Math.round(origH * r);
+      } else {
+        sw = origW;
+        sh = Math.round(origW / r);
+      }
+      sx = Math.round((origW - sw) / 2);
+      sy = Math.round((origH - sh) / 2);
     }
-    sx = Math.round((origW - sw) / 2);
-    sy = Math.round((origH - sh) / 2);
-  } else if (state.cropRatio === '3:1') {
-    const r = 3 / 1;
-    if (origW / origH > r) {
-      sh = origH;
-      sw = Math.round(origH * r);
-    } else {
-      sw = origW;
-      sh = Math.round(origW / r);
-    }
-    sx = Math.round((origW - sw) / 2);
-    sy = Math.round((origH - sh) / 2);
   }
 
   // Draw the photo with rotation and optional horizontal mirror flip
@@ -785,6 +804,12 @@ export function updateStatusBadges() {
       elements.portalBadgeText.textContent = 'Ready for US Visa / Passport';
     } else if (key === 'uk-eu-passport') {
       elements.portalBadgeText.textContent = 'Ready for UK / EU Passport';
+    } else if (key === 'canada-passport') {
+      elements.portalBadgeText.textContent = 'Ready for Canada IRCC / PR';
+    } else if (key === 'australia-passport') {
+      elements.portalBadgeText.textContent = 'Ready for Australia DFAT';
+    } else if (key === 'uae-visa') {
+      elements.portalBadgeText.textContent = 'Ready for UAE / Dubai Visa';
     } else if (key === 'ssc-upsc') {
       elements.portalBadgeText.textContent = 'Ready for SSC / UPSC / Exam';
     } else if (key.startsWith('bpsc')) {
@@ -1042,7 +1067,7 @@ export function initStudio() {
   if (elements.maxKbInput) {
     elements.maxKbInput.addEventListener('change', (e) => {
       let val = parseInt(e.target.value, 10) || 50;
-      val = Math.max(state.minKB, Math.min(2000, val));
+      val = Math.max(state.minKB, Math.min(4096, val));
       state.maxKB = val;
       e.target.value = val;
       if (elements.maxKbSlider) elements.maxKbSlider.value = Math.min(500, val);
