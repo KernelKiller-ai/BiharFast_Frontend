@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="Create compliant 50x70 mm (591x827 px) Canada Passport, PR Card, and Express Entry IRCC digital photos directly in your browser. 100% private, zero uploads.">
+  <meta name="keywords" content="canada passport photo 50x70mm, canada pr photo resizer, ircc digital photo specs, express entry photo maker, 591x827 pixel photo, 420x540 ircc photo">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BF Studio by BiharFast">
+  <meta property="og:title" content="Canada Passport & PR Photo Maker (50x70 mm / 591x827 px IRCC Specs)">
+  <meta property="og:description" content="Create compliant 50x70 mm (591x827 px) Canada Passport, PR Card, and Express Entry IRCC digital photos directly in your browser. 100% private, zero uploads.">
+  <meta property="og:url" content="https://www.biharfast.in/tools/canada-pr-photo-50x70mm">
+  <meta property="og:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canada Passport & PR Photo Maker (50x70 mm / 591x827 px IRCC Specs)">
+  <meta name="twitter:description" content="Create compliant 50x70 mm (591x827 px) Canada Passport, PR Card, and Express Entry IRCC digital photos directly in your browser. 100% private, zero uploads.">
+  <meta name="twitter:image" content="https://www.biharfast.in/assets/img/og-banner.png">
+
+  <title>Canada Passport & PR Photo Maker (50x70 mm / 591x827 px IRCC Specs)</title>
+  <link rel="canonical" href="https://www.biharfast.in/tools/canada-pr-photo-50x70mm">
+  <link rel="alternate" hreflang="en" href="https://www.biharfast.in/tools/canada-pr-photo-50x70mm">
+  <link rel="alternate" hreflang="x-default" href="https://www.biharfast.in/tools/canada-pr-photo-50x70mm">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/studio.css">
+  <script src="../assets/js/main.js" defer></script>
+  <!-- BiharFast KB Engine (Pure Client-Side ES Module) -->
+  <script type="module" src="../assets/js/kb-engine.js"></script>
+  <!-- pdf-lib (Local bundle with fallback) for high-performance multi-page PDF compilation -->
+  <script src="../assets/js/pdf-lib.min.js"></script>
+  <!-- PDF.js (Local bundle with fallback) for rendering local PDFs to HTML5 Canvas -->
+  <script src="../assets/js/pdf.min.js"></script>
+  <!-- BiharFast PDF Engine (Client-Side Multi-Page ES Module) -->
+  <script type="module" src="../assets/js/pdf-engine.js"></script>
+  <!-- jsPDF for fallback -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BF Studio - Canada Passport & PR Photo Maker (50x70 mm)",
+        "url": "https://www.biharfast.in/tools/canada-pr-photo-50x70mm",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "Create compliant 50x70 mm (591x827 px) Canada Passport, PR Card, and Express Entry IRCC digital photos directly in your browser. 100% private, zero uploads.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+              {
+                      "@type": "Question",
+                      "name": "What pixel dimensions does IRCC require for Canada PR digital photos?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "IRCC specifies a minimum of 420 x 540 pixels and a 50 x 70 mm print aspect ratio. At 300 DPI, 50 x 70 mm equals 591 x 827 pixels."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "What is the file size limit for IRCC Express Entry photos?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "IRCC accepts JPEG files between 60 KB and 4 MB (4000 KB)."
+                      }
+              },
+              {
+                      "@type": "Question",
+                      "name": "Are my personal photos uploaded to any server?",
+                      "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "No. Everything runs 100% locally in your web browser via HTML5 Canvas."
+                      }
+              }
+      ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="studio-page" data-default-preset="canada-passport">
+  <!-- Shared Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="BF Studio home">
+        <span class="brand-mark">
+          <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+          <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+        </span>
+        <span class="brand-text">BF<span class="brand-name-accent">Studio</span><small class="brand-in"> by BiharFast</small></span>
+      </a>
+
+      <!-- 100% Offline Ready Header Badge -->
+      <div class="header-offline-pill" id="headerOfflineBadge" title="BF Studio is 100% cached &amp; works offline without internet">
+        <span class="offline-pulse-dot"></span>
+        <span class="offline-text" id="headerOfflineText">Offline Ready</span>
+      </div>
+
+      <button class="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-primary-nav>
+        <a href="/">Home</a>
+        <a href="/tools/studio" style="color: var(--cyan); font-weight: 750;">Studio (Tools)</a>
+        <a href="/#mission">Mission</a>
+        <a class="nav-cta" href="/#idea-form">Idea Box <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Studio Hero Title -->
+    <section class="studio-hero page-width">
+      <div class="studio-badge">
+        <span class="badge-dot"></span>
+        <span>100% CLIENT-SIDE • ZERO SERVER UPLOADS • WORKS OFFLINE</span>
+      </div>
+      <h1>Canada Passport &amp; PR Photo Maker <span class="text-gradient">(50×70 mm / IRCC)</span></h1>
+      <p>Format compliant 50×70 mm (591×827 px at 300 DPI) Canadian Passport, PR Card, and IRCC Express Entry digital photos locally in your browser. Zero server uploads.</p>
+      
+      <!-- Mobile-First Hindi / Hinglish Status Badges -->
+      <div class="studio-status-strip" aria-label="Passport Status Badges">
+        <span class="status-badge badge-limit" id="portalBadge">
+          <span class="badge-dot-green"></span>
+          <span id="portalBadgeText">Ready for Canada IRCC / PR</span>
+        </span>
+        <span class="status-badge badge-limit" id="limitBadge">
+          <span class="badge-icon">⚡</span>
+          <span id="limitBadgeText">60 KB – 4 MB</span>
+        </span>
+        <span class="status-badge badge-offline" id="statusBadgeOffline">
+          <span class="badge-icon">🔒</span>
+          <span id="statusBadgeOfflineText">100% Offline - No Upload</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- Interactive 2-Column Studio Workspace -->
+    <section class="studio-workspace-container" aria-label="Photoshop Studio Workspace">
+      <div class="studio-grid">
+        
+        <!-- Left Column: Live Preview Canvas & Dropzone -->
+        <div class="workspace-card" id="workspaceCard">
+          
+          <!-- Top Tool Bar with Resolution, Meta & View Controls -->
+          <div class="workspace-topbar">
+            <div class="file-info-tags">
+              <span class="info-chip" id="fileNameTag">File: <strong>Select Photo</strong></span>
+              <span class="info-chip badge-green" id="originalMetaTag">Original: <strong>0 × 0 px (0 KB)</strong></span>
+              <span class="info-chip badge-cyan" id="outputMetaTag">Output: <strong>0 × 0 px</strong></span>
+            </div>
+
+            <div class="viewport-controls">
+              <button class="icon-btn" id="zoomOutBtn" title="Zoom Out" aria-label="Zoom Out" disabled>−</button>
+              <span class="info-chip" id="zoomLevelTag">100%</span>
+              <button class="icon-btn" id="zoomInBtn" title="Zoom In" aria-label="Zoom In" disabled>+</button>
+              <button class="icon-btn" id="rotateBtn" title="Rotate 90° Clockwise" aria-label="Rotate 90 degrees" disabled>↻</button>
+              <button class="icon-btn" id="flipHBtn" title="Flip Horizontal (Mirror)" aria-label="Flip Horizontal" disabled>⇄</button>
+              <button class="icon-btn" id="resetZoomBtn" title="Fit to Screen" aria-label="Reset View" disabled>⛶</button>
+            </div>
+          </div>
+
+          <!-- Canvas Viewport -->
+          <div class="canvas-viewport" id="canvasViewport">
+            <!-- Dropzone Overlay (Visible when no image is loaded) -->
+            <div class="dropzone-overlay" id="dropzone" role="button" tabindex="0" aria-label="Upload photo for passport formatting">
+              <div class="dropzone-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+              </div>
+              <h2 class="dropzone-title">Drag &amp; Drop Your Portrait Photo Here</h2>
+              <p class="dropzone-subtitle">Or click to browse JPG, PNG, or WebP from your device</p>
+              <div class="dropzone-badge-list">
+                <span class="format-pill">JPG / JPEG</span>
+                <span class="format-pill">PNG</span>
+                <span class="format-pill">WEBP</span>
+                <span class="format-pill">PDF Document</span>
+              </div>
+              <input type="file" id="fileInput" class="visually-hidden" accept="image/jpeg,image/png,image/webp,application/pdf">
+            </div>
+
+            <!-- Canvas Wrapper (Rendered when file is active) -->
+            <div class="canvas-wrapper" id="canvasWrapper">
+              <canvas id="studioCanvas"></canvas>
+            </div>
+          </div>
+
+          <!-- Bottom Status & Action Bar -->
+          <div class="workspace-bottombar">
+            <div class="output-meta">
+              <span>Estimated Output:</span>
+              <span class="output-size-pill" id="outputSizePill">0 KB</span>
+              <span id="targetStatusText" style="color: var(--muted); font-size: 0.8rem;">Ready</span>
+            </div>
+
+            <div class="bottom-action-buttons">
+              <button class="btn-secondary" id="clearBtn" disabled>
+                <span aria-hidden="true">✕</span> Reset All
+              </button>
+              <button class="btn-primary" id="downloadBtn" disabled>
+                <span aria-hidden="true">↓</span> Download File
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Tabbed Control Panel -->
+        <div class="controls-card" id="controlsCard">
+          
+          <!-- Navigation Tabs -->
+          <div class="tabs-nav" role="tablist" aria-label="Studio Tools Tabs">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="pane-resizer" id="tab-resizer" data-target="pane-resizer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>KB Resizer</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="pane-namedate" id="tab-namedate" data-target="pane-namedate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              <span>Name & Date</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="pane-pdf" id="tab-pdf" data-target="pane-pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>PDF Export</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="pane-touchup" id="tab-touchup" data-target="pane-touchup">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <span>Touch-Up</span>
+            </button>
+          </div>
+
+          <!-- Tabs Content Body -->
+          <div class="tab-content">
+            
+            <!-- TAB 1: KB Resizer -->
+            <div class="tab-pane active" id="pane-resizer" role="tabpanel" aria-labelledby="tab-resizer">
+              
+              <div class="control-section">
+                <span class="control-label">1-Click International Passport Presets</span>
+                <div class="presets-grid" id="examPresetsGrid">
+                  <button type="button" class="preset-chip active" data-preset="canada-passport">Canada Passport / PR (50×70 mm / 591×827 px)</button>
+                  <button type="button" class="preset-chip" data-preset="us-passport">US Passport (2×2 in / 600×600 px)</button>
+                  <button type="button" class="preset-chip" data-preset="uk-eu-passport">UK / Schengen (35×45 mm)</button>
+                  <button type="button" class="preset-chip" data-preset="custom">Custom Dimensions &amp; KB</button>
+                </div>
+              </div>
+
+              <div class="control-section">
+                <div class="control-label">
+                  <span>Target File Size Range (Min - Max KB)</span>
+                  <span class="val-tag" id="targetKbRangeDisplay">20 KB - 50 KB</span>
+                </div>
+                <div class="input-row">
+                  <div>
+                    <label class="field-sublabel" for="minKbInput">Min KB (Portal Minimum)</label>
+                    <input type="number" class="input-text" id="minKbInput" min="5" max="2000" value="20">
+                  </div>
+                  <div>
+                    <label class="field-sublabel" for="maxKbInput">Max KB (Portal Limit)</label>
+                    <input type="number" class="input-text" id="maxKbInput" min="5" max="2000" value="50">
+                  </div>
+                </div>
+                <div class="slider-container">
+                  <input type="range" class="custom-range" id="maxKbSlider" min="10" max="500" step="5" value="50">
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:0.7rem; color:var(--muted); margin-top:4px;">
+                  <span>10 KB</span>
+                  <span>50 KB</span>
+                  <span>240 KB (US Max)</span>
+                  <span>500 KB</span>
+                </div>
+              </div>
+
+              <div class="control-section">
+                <span class="control-label">Dimensions (Pixels)</span>
+                <div class="input-row">
+                  <div>
+                    <label class="field-sublabel" for="dimWidth">Width (px)</label>
+                    <input type="number" class="input-text" id="dimWidth" placeholder="e.g. 350">
+                  </div>
+                  <div>
+                    <label class="field-sublabel" for="dimHeight">Height (px)</label>
+                    <input type="number" class="input-text" id="dimHeight" placeholder="e.g. 450">
+                  </div>
+                </div>
+                <div class="toggle-row">
+                  <span style="font-size:0.82rem; color:var(--muted);">Lock Aspect Ratio</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="lockAspectCheckbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="control-section">
+                <span class="control-label">Output Format</span>
+                <select class="input-select" id="formatSelect">
+                  <option value="image/jpeg" selected>JPG / JPEG (Official Portal Standard)</option>
+                  <option value="image/png">PNG (Clean & Lossless)</option>
+                  <option value="image/webp">WEBP (Modern Compressed)</option>
+                </select>
+              </div>
+
+              <div class="tab-alert success">
+                <span aria-hidden="true">✦</span>
+                <span>BF Studio automatically balances JPEG quality and exact pixel dimensions to meet official biometric portal limits locally in your browser.</span>
+              </div>
+            </div>
+
+            <!-- TAB 2: Name & Date (DOPO) -->
+            <div class="tab-pane" id="pane-namedate" role="tabpanel" aria-labelledby="tab-namedate">
+              <div class="tab-alert">
+                <span aria-hidden="true">ℹ</span>
+                <span>Optional text strip for forms that require a printed name or date below the portrait. Leave disabled for standard US, UK, and Schengen passports.</span>
+              </div>
+
+              <div class="control-section">
+                <div class="toggle-row" style="border:none; padding-top:0;">
+                  <span style="font-size:0.88rem; font-weight:700; color:var(--ink);">Enable Name &amp; Date Strip</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="enableNameDateToggle" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="control-section" id="nameDateControlsContainer">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                  <label class="field-sublabel" for="candidateNameInput" style="margin:0;">Line 1: Candidate Full Name</label>
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <label for="nameUppercaseToggle" style="font-size:0.74rem; color:var(--muted); cursor:pointer;">Auto-UPPERCASE</label>
+                    <input type="checkbox" id="nameUppercaseToggle" checked style="cursor:pointer;">
+                  </div>
+                </div>
+                <input type="text" class="input-text" id="candidateNameInput" placeholder="e.g. RAHUL KUMAR" value="ANURAG KUMAR" style="margin-bottom:12px;">
+
+                <div class="input-row">
+                  <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                      <label class="field-sublabel" for="photoDateInput" style="margin:0;">Line 2: Date of Photo (DD-MM-YYYY)</label>
+                      <button type="button" id="todayDateBtn" style="background:none; border:none; padding:0; color:var(--cyan); font-size:0.72rem; cursor:pointer; text-decoration:underline;">Today</button>
+                    </div>
+                    <input type="text" class="input-text" id="photoDateInput" placeholder="DD-MM-YYYY" value="19-11-2026">
+                  </div>
+                  <div>
+                    <label class="field-sublabel" for="stripModeSelect">White Strip Placement</label>
+                    <select class="input-select" id="stripModeSelect">
+                      <option value="append" selected>Append Below (18% Height)</option>
+                      <option value="overlay">Overlay on Bottom Frame</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="control-section">
+                  <div class="control-label">
+                    <span>Crisp White Strip Height</span>
+                    <span class="val-tag" id="stripHeightDisplay">18%</span>
+                  </div>
+                  <input type="range" class="custom-range" id="stripHeightSlider" min="12" max="28" value="18">
+                </div>
+
+                <div class="control-section" style="margin-top:16px;">
+                  <button type="button" class="btn-primary" id="downloadNameDatePhotoBtn" style="width: 100%; justify-content: center; padding: 12px 18px; font-size: 0.94rem;">
+                    <span aria-hidden="true">⚡</span> Download 20-50 KB Ready JPG
+                  </button>
+                  <p style="margin: 8px 0 0; font-size: 0.74rem; color: var(--muted); text-align: center;">
+                    Piped through kb-engine: strictly compliant 20 - 50 KB JPG for application portals.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 3: PDF 200KB & PDF to JPG Studio -->
+            <div class="tab-pane" id="pane-pdf" role="tabpanel" aria-labelledby="tab-pdf">
+              
+              <!-- Submode Switcher: Photos to PDF vs PDF to JPG -->
+              <div class="pdf-mode-switcher" id="pdfModeSwitcher" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px;">
+                <button type="button" class="aspect-btn active" id="pdfModeCompilerBtn" style="padding: 10px 6px; font-weight: 750;">
+                  📑 Photos to PDF (&lt;200 KB)
+                </button>
+                <button type="button" class="aspect-btn" id="pdfModeExtractorBtn" style="padding: 10px 6px; font-weight: 750;">
+                  🖼️ PDF to JPG (Extract)
+                </button>
+              </div>
+
+              <!-- ============================================== -->
+              <!-- SUB-MODE 1: Photos to PDF Compiler (<200 KB)   -->
+              <!-- ============================================== -->
+              <div id="pdfCompilerSection">
+                <div class="tab-alert warning">
+                  <span aria-hidden="true">⚡</span>
+                  <span><strong>Client-Side PDF Compiler:</strong> Merge passport scans or supporting documents into a single <strong>100 KB / 150 KB / 200 KB PDF</strong> locally.</span>
+                </div>
+
+                <!-- Target PDF Limit Selector -->
+                <div class="control-section">
+                  <span class="control-label">Target PDF Size Limit</span>
+                  <div class="presets-grid" id="pdfPresetGrid">
+                    <button type="button" class="preset-chip active" data-pdfkb="200">Standard &lt;200 KB</button>
+                    <button type="button" class="preset-chip" data-pdfkb="150">Medium &lt;150 KB</button>
+                    <button type="button" class="preset-chip" data-pdfkb="100">Strict &lt;100 KB</button>
+                    <button type="button" class="preset-chip" data-pdfkb="300">Standard 300 KB</button>
+                  </div>
+                </div>
+
+                <!-- Document Photos Multi-Upload & Page Manager -->
+                <div class="control-section">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <span class="control-label" style="margin-bottom:0;">Document Pages (Photos)</span>
+                    <button type="button" class="aspect-btn" id="clearAllPdfPagesBtn" style="font-size:0.7rem; padding:3px 8px; color:var(--amber); display:none;">Clear All</button>
+                  </div>
+
+                  <input type="file" id="pdfMultiFileInput" accept="image/jpeg,image/png,image/webp" multiple class="visually-hidden">
+                  
+                  <button type="button" class="btn-secondary" id="addPdfPageBtn" style="width: 100%; justify-content: center; gap: 8px; margin-bottom: 6px;">
+                    <span aria-hidden="true">📁</span> + Add Document Photos
+                  </button>
+
+                  <button type="button" class="aspect-btn" id="addCurrentCanvasToPdfBtn" style="width: 100%; justify-content: center; margin-bottom: 12px; font-size: 0.74rem;">
+                    📷 Current Workspace Photo ko Page banayein
+                  </button>
+
+                  <!-- Visual Page Cards Container -->
+                  <div class="pdf-pages-list" id="pdfPagesList">
+                    <div class="pdf-empty-state" id="pdfEmptyState">
+                      <span>📄 No pages added yet.<br>Click the button above to add document images.</span>
+                    </div>
+                  </div>
+
+                  <!-- Page Summary Info Strip -->
+                  <div class="pdf-summary-strip" id="pdfSummaryStrip" style="margin-top: 8px; font-size: 0.74rem; color: var(--muted); display: flex; justify-content: space-between;">
+                    <span>Pages: <strong id="pdfPageCount" style="color:var(--ink);">0</strong></span>
+                    <span>Target Limit: <strong id="pdfTargetLimitTag" style="color: var(--cyan);">Strict &lt;200 KB</strong></span>
+                  </div>
+                </div>
+
+                <!-- Page Orientation -->
+                <div class="control-section">
+                  <span class="control-label">PDF Page Orientation</span>
+                  <select class="input-select" id="pdfOrientation">
+                    <option value="portrait" selected>Portrait (Standard Document)</option>
+                    <option value="landscape">Landscape (Horizontal Document)</option>
+                    <option value="auto">Auto Detect according to Photo</option>
+                  </select>
+                </div>
+
+                <!-- Dynamic Progress Indicator (Visible during generation) -->
+                <div class="pdf-progress-box" id="pdfProgressBox" style="display: none; margin: 14px 0;">
+                  <div class="pdf-progress-bar">
+                    <div class="pdf-progress-fill" id="pdfProgressFill" style="width: 0%;"></div>
+                  </div>
+                  <div class="pdf-progress-text" id="pdfProgressText" style="font-size: 0.75rem; color: var(--cyan); margin-top: 6px; text-align: center;">Compressing pages…</div>
+                </div>
+
+                <!-- Generate Button -->
+                <div class="control-section">
+                  <button type="button" class="btn-primary" id="generatePdfBtn" style="width: 100%; justify-content: center;" disabled>
+                    <span aria-hidden="true">📄</span> Generate &amp; Download PDF (&lt;200 KB)
+                  </button>
+                </div>
+
+                <!-- Success / Ready Status Notice -->
+                <div class="tab-alert success" id="pdfSuccessNotice" style="display: none; margin-top: 10px;">
+                  <span aria-hidden="true">✓</span>
+                  <span id="pdfSuccessNoticeText">PDF ready!</span>
+                </div>
+              </div>
+
+              <!-- ============================================== -->
+              <!-- SUB-MODE 2: PDF to JPG Extractor (PDF.js)      -->
+              <!-- ============================================== -->
+              <div id="pdfExtractorSection" style="display: none;">
+                <div class="tab-alert warning">
+                  <span aria-hidden="true">💡</span>
+                  <span><strong>PDF to JPG Extractor:</strong> Convert local PDF pages into high-resolution JPG images or send them directly to the KB Resizer.</span>
+                </div>
+
+                <!-- Upload Local PDF File -->
+                <div class="control-section">
+                  <span class="control-label">Upload Local PDF Document</span>
+                  <input type="file" id="pdfExtractorFileInput" accept="application/pdf" class="visually-hidden">
+                  
+                  <button type="button" class="btn-primary" id="selectPdfForExtractBtn" style="width: 100%; justify-content: center; gap: 8px; padding: 12px 16px;">
+                    <span aria-hidden="true">📂</span> Select Local PDF Document
+                  </button>
+
+                  <p class="field-sublabel" style="margin-top: 6px; font-size: 0.72rem; line-height: 1.4;">
+                    100% Offline: PDF file client-side browser me hi canvas par render hoti hai. Koi data bahar nahi jata.
+                  </p>
+                </div>
+
+                <!-- Render Scale Selector -->
+                <div class="control-section">
+                  <span class="control-label">Render Resolution (Quality)</span>
+                  <select class="input-select" id="pdfRenderScaleSelect">
+                    <option value="1.5">Standard (1.5× Scale - Tez Rendering)</option>
+                    <option value="2.0" selected>High Resolution (2.0× Scale - Crisp Text)</option>
+                    <option value="3.0">Ultra HD (3.0× Scale - Marksheet Print)</option>
+                  </select>
+                </div>
+
+                <!-- Extractor Progress Indicator -->
+                <div class="pdf-progress-box" id="pdfExtractProgressBox" style="display: none; margin: 12px 0;">
+                  <div class="pdf-progress-bar">
+                    <div class="pdf-progress-fill" id="pdfExtractProgressFill" style="width: 0%;"></div>
+                  </div>
+                  <div class="pdf-progress-text" id="pdfExtractProgressText" style="font-size: 0.75rem; color: var(--cyan); margin-top: 6px; text-align: center;">PDF render ho raha hai…</div>
+                </div>
+
+                <!-- Extracted Pages Visual List -->
+                <div class="control-section">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <span class="control-label" style="margin-bottom: 0;">Extracted Pages (<span id="pdfExtractedCount">0</span>)</span>
+                    <button type="button" class="aspect-btn" id="downloadAllPagesJpgBtn" style="font-size: 0.7rem; padding: 3px 8px; color: var(--cyan); display: none;">
+                      ⬇ Download All JPGs
+                    </button>
+                  </div>
+
+                  <div class="pdf-extracted-list" id="pdfExtractedPagesList">
+                    <div class="pdf-empty-state" id="pdfExtractEmptyState">
+                      <span>📄 Abhi koi PDF load nahi hai.<br>Upar button se PDF Document upload karein.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Shared Privacy Notice -->
+              <div class="tab-alert success" style="margin-top: 14px;">
+                <span aria-hidden="true">🔒</span>
+                <span>Client-Side PDF compilation &amp; extraction. Aapka dastavez internet par kisi third-party server par nahi jata.</span>
+              </div>
+            </div>
+
+            <!-- TAB 4: Touch-Up & Filters -->
+            <div class="tab-pane" id="pane-touchup" role="tabpanel" aria-labelledby="tab-touchup">
+              
+              <!-- 1-Click Signature Paper Cleaner -->
+              <div class="control-section">
+                <span class="control-label">1-Click Signature &amp; Document Fixes</span>
+                <button type="button" class="btn-primary" id="cleanSignatureBtn" style="width: 100%; justify-content: center; margin-bottom: 8px; padding: 11px 16px;">
+                  ✍ 1-Click Signature Paper Cleaner
+                </button>
+                <p class="field-sublabel" style="line-height: 1.5; margin-bottom: 12px; font-size: 0.73rem;">
+                  Mobile camera ke shadows, peelepan aur desk glare ko mita kar pure white paper par crisp dark ink banata hai.
+                </p>
+                <button type="button" class="aspect-btn" id="autoEnhanceBtn" style="width: 100%; text-align: center; padding: 8px;">
+                  ✨ Auto Enhance Photo &amp; Document
+                </button>
+              </div>
+
+              <!-- Canvas Transforms: Rotate 90° & Flip Horizontal -->
+              <div class="control-section">
+                <span class="control-label">Canvas Transforms</span>
+                <div class="input-row">
+                  <button type="button" class="btn-secondary" id="rotateTabBtn" style="justify-content: center; padding: 9px 12px; font-size: 0.84rem;">
+                    ↻ Rotate 90°
+                  </button>
+                  <button type="button" class="btn-secondary" id="flipHTabBtn" style="justify-content: center; padding: 9px 12px; font-size: 0.84rem;">
+                    ⇄ Flip Horizontal
+                  </button>
+                </div>
+              </div>
+
+              <!-- Brightness & Contrast -->
+              <div class="control-section">
+                <div class="control-label">
+                  <span>Brightness (Ujala)</span>
+                  <span class="val-tag" id="brightnessDisplay">0%</span>
+                </div>
+                <input type="range" class="custom-range" id="brightnessSlider" min="-100" max="100" value="0">
+              </div>
+
+              <div class="control-section">
+                <div class="control-label">
+                  <span>Contrast (Gadhapan)</span>
+                  <span class="val-tag" id="contrastDisplay">0%</span>
+                </div>
+                <input type="range" class="custom-range" id="contrastSlider" min="-100" max="100" value="0">
+              </div>
+
+              <div class="control-section">
+                <div class="toggle-row">
+                  <span style="font-size:0.82rem; color:var(--muted);">Black &amp; White Mode (Grayscale)</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="grayscaleToggle">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Aspect Ratio Crop Presets -->
+              <div class="control-section">
+                <span class="control-label">Aspect-Ratio Crop Presets</span>
+                <div class="aspect-btn-grid" id="cropPresetsGrid" style="grid-template-columns: repeat(2, 1fr); gap: 8px;">
+                  <button type="button" class="aspect-btn active" data-ratio="free">Free (Original)</button>
+                  <button type="button" class="aspect-btn" data-ratio="3.5:4.5">Passport 3.5:4.5</button>
+                  <button type="button" class="aspect-btn" data-ratio="1:1">Square 1:1</button>
+                  <button type="button" class="aspect-btn" data-ratio="3:1">Signature 3:1</button>
+                </div>
+              </div>
+
+              <div class="control-section">
+                <button type="button" class="btn-secondary" id="resetFiltersBtn" style="width: 100%; justify-content: center;">
+                  Reset Filters &amp; Transforms
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="studio-guide-section page-width" aria-labelledby="guide-heading">
+      <div class="guide-block">
+        <h2 id="guide-heading" class="guide-heading">Canada Passport, PR &amp; Express Entry Photo Specifications (IRCC 50×70 mm)</h2>
+        <p class="guide-lead">Immigration, Refugees and Citizenship Canada (IRCC) enforces one of the strictest digital and print passport photo specifications globally. Whether you are submitting an Express Entry Permanent Residence (PR) e-APR, renewing a Canadian PR Card, applying for a Study/Work Permit, or printing 50 × 70 mm Canadian Passport photos, your portrait must meet exact frame ratios, chin-to-crown head heights, and uncompressed clarity limits.</p>
+        <p class="guide-lead">BF Studio runs 100% locally inside your browser using HTML5 Canvas. Your personal ID photos never leave your device, giving you instant IRCC-compliant sizing without cloud uploads.</p>
+
+        <div class="spec-table-container">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Requirement</th>
+                <th>Official IRCC / Canada Passport Standard</th>
+                <th>BF Studio Default</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Print Dimensions</strong></td>
+                <td>50 mm wide × 70 mm high (2 × 2¾ inches)</td>
+                <td><span class="table-tag blue">50 × 70 mm</span></td>
+              </tr>
+              <tr>
+                <td><strong>Digital Pixel Size (300 DPI)</strong></td>
+                <td>591 × 827 px at 300 DPI (IRCC online minimum: 420 × 540 px)</td>
+                <td><span class="table-tag blue">591 × 827 px</span></td>
+              </tr>
+              <tr>
+                <td><strong>Aspect Ratio</strong></td>
+                <td>5 : 7 Portrait</td>
+                <td><span class="table-tag">5:7 Locked</span></td>
+              </tr>
+              <tr>
+                <td><strong>Head Height (Chin to Crown)</strong></td>
+                <td>31 mm to 36 mm (1¼ to 1⁷⁄₁₆ inches) on a 70 mm print</td>
+                <td><span class="table-tag blue">5:7 Crop Tool</span></td>
+              </tr>
+              <tr>
+                <td><strong>File Size &amp; Format</strong></td>
+                <td>JPEG (.jpg), minimum 60 KB, maximum 4 MB (4000 KB)</td>
+                <td><span class="table-tag">60 KB – 4 MB</span></td>
+              </tr>
+              <tr>
+                <td><strong>Background &amp; Expression</strong></td>
+                <td>Plain white or light-colored background; neutral expression, mouth closed</td>
+                <td><span class="table-tag">Brightness / Contrast</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="guide-block">
+        <h3 class="guide-heading">How to Create a Compliant Canada PR &amp; Passport Photo in 4 Steps</h3>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h4>Take a Neutral-Expression Photo</h4>
+            <p>Stand against a plain white wall in uniform lighting. Look straight at the camera with a neutral expression (no smiling, mouth closed, eyes clearly visible, no glare on glasses).</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h4>Drop Into BF Studio</h4>
+            <p>Drag your photo onto the canvas above. The <strong>Canada Passport / PR (50×70 mm / 591×827 px)</strong> preset is pre-selected automatically with IRCC file-size bounds.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h4>Frame Chin-to-Crown (31–36 mm)</h4>
+            <p>Check the framing in the <strong>Touch-Up</strong> tab so your head height spans roughly half the vertical frame (45%–52%), leaving clean space above your hair and showing your upper shoulders.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">4</span>
+            <h4>Download IRCC-Ready JPEG</h4>
+            <p>Click <strong>Download File</strong> to save a crisp 591×827 px JPEG ready for IRCC Express Entry, PR Portal, or 50×70 mm studio printing.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="guide-block">
+        <h3 class="guide-heading">Common IRCC &amp; Canada PR Photo Rejections (And Fixes)</h3>
+        <div class="fixes-grid">
+          <div class="fix-card solved">
+            <div class="fix-title">✓ File Below 60 KB or Over-Compressed</div>
+            <p class="fix-text"><strong>Fix:</strong> IRCC rejects low-resolution thumbnails under 60 KB. Our Canada PR preset enforces a 60 KB minimum floor and up to 4 MB ceiling to preserve sharp facial detail.</p>
+          </div>
+          <div class="fix-card solved">
+            <div class="fix-title">✓ Incorrect 50×70 mm (5:7) Proportions</div>
+            <p class="fix-text"><strong>Fix:</strong> Standard 35×45 mm or 2×2 in photos fail Canadian aspect checks. BF Studio locks dimensions to 591 × 827 px (exact 5:7 ratio at 300 DPI).</p>
+          </div>
+          <div class="fix-card solved">
+            <div class="fix-title">✓ Smiling, Shadows, or Altered Appearance</div>
+            <p class="fix-text"><strong>Fix:</strong> IRCC strictly requires a neutral facial expression with mouth closed and zero digital retouching or background AI cut-outs. Use natural daylight against a real white wall.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="guide-block">
+        <h3 class="guide-heading">Canada Passport &amp; PR Photo FAQs</h3>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <h4 class="faq-question">What pixel dimensions does IRCC require for Canada PR digital photos?</h4>
+            <div class="faq-answer">
+              <p>IRCC specifies a minimum of <strong>420 × 540 pixels</strong> and a physical print ratio of 50 × 70 mm. At 300 DPI, 50 × 70 mm equals <strong>591 × 827 pixels</strong>, which exceeds IRCC's minimum while preserving exact 5:7 proportions.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-question">What is the maximum file size for IRCC Express Entry and PR Portal uploads?</h4>
+            <div class="faq-answer">
+              <p>IRCC accepts JPEG or PNG files up to <strong>4 MB (4000 KB)</strong> and at least 60 KB (or ~240 KB recommended for best clarity). BF Studio keeps your output cleanly within this range.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-question">Are my personal photos uploaded to any server?</h4>
+            <div class="faq-answer">
+              <p>No. Everything runs 100% locally in your web browser via HTML5 Canvas. Your passport and PR photos never leave your device.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="related-tools-box">
+        <div class="related-tools-header">
+          <h3>International Passport &amp; Visa Presets</h3>
+          <p>100% Client-Side · Zero Server Uploads · Works Offline</p>
+        </div>
+        <div class="related-tools-grid">
+          <a href="/tools/us-passport-photo-2x2" class="related-tool-pill">
+            <span class="related-tool-icon">🇺🇸</span>
+            <span>US Passport 2×2 in (600×600)</span>
+          </a>
+          <a href="/tools/uk-schengen-passport-photo-35x45mm" class="related-tool-pill">
+            <span class="related-tool-icon">🇬🇧</span>
+            <span>UK / Schengen 35×45 mm</span>
+          </a>
+          <a href="/tools/canada-pr-photo-50x70mm" class="related-tool-pill">
+            <span class="related-tool-icon">🇨🇦</span>
+            <span>Canada PR &amp; Passport 50×70 mm</span>
+          </a>
+          <a href="/tools/australia-uae-passport-photo" class="related-tool-pill">
+            <span class="related-tool-icon">🇦🇺</span>
+            <span>Australia &amp; UAE Visa Photos</span>
+          </a>
+          <a href="/tools/passport-photo-sizes-guide" class="related-tool-pill">
+            <span class="related-tool-icon">🌍</span>
+            <span>50+ Countries Size Directory</span>
+          </a>
+          <a href="/tools/passport-photo-maker" class="related-tool-pill">
+            <span class="related-tool-icon">🛂</span>
+            <span>All-in-One Passport Maker</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-column">
+        <a class="brand footer-brand" href="/" aria-label="BiharFast home">
+          <span class="brand-mark">
+            <svg data-image-fallback="brand" viewBox="0 0 32 32" aria-hidden="true"><path fill="#04221d" d="M8 6h9.1c4.4 0 7 2.2 7 5.8 0 2-1 3.5-2.8 4.3 2.6.7 4.1 2.5 4.1 5.1 0 4-2.9 6.8-7.8 6.8H8V6Zm5 4.2v4.2h4.2c1.5 0 2.3-.7 2.3-2.1s-.8-2.1-2.3-2.1H13Zm0 8.3v5.1h4.8c1.7 0 2.7-.9 2.7-2.5s-1-2.6-2.7-2.6H13Z"/></svg>
+            <img class="brand-logo-image" src="../assets/img/logo.png" alt="BF Studio Logo" data-optional-image="brand" hidden>
+          </span>
+          <span>BF<span class="brand-name-accent">Studio</span><small>.in</small></span>
+        </a>
+        <p class="footer-summary">Fast, private client-side file and image utilities. Processed locally in your browser with zero cloud uploads.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/916200554191" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          <a href="mailto:devanuragai@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>Quick Links</h2>
+        <nav class="footer-links" aria-label="Quick Links">
+          <a href="/">Home</a>
+          <a href="/tools/studio">Studio Tool</a>
+          <a href="/pages/about">About Us</a>
+          <a href="/pages/contact">Contact Us</a>
+          <a href="/#idea-form">Submit Idea</a>
+        </nav>
+      </div>
+      <div class="footer-column">
+        <h2>Legal &amp; Compliance</h2>
+        <nav class="footer-links" aria-label="Legal and Compliance">
+          <a href="/pages/privacy-policy">Privacy Policy</a>
+          <a href="/pages/disclaimer">Disclaimer</a>
+          <a href="../sitemap.xml">Sitemap</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom page-width">
+      <p>© 2026 BF Studio · Powered by BiharFast (biharfast.in) · <em>Built in India for the World</em></p>
+      <p class="independent-note"><strong>Independent platform</strong> · Client-side browser processing · Zero data stored.</p>
+    </div>
+  </footer>
+
+  <!-- BiharFast Studio Core (Connected to kb-engine.js) -->
+  <script type="module" src="../assets/js/studio-core.js"></script>
+
+  <!-- Service Worker Registration for 100% Offline Support -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        const swPath = window.location.pathname.includes('/tools/') ? '../sw.js' : './sw.js';
+        navigator.serviceWorker.register(swPath, { scope: '/' })
+          .catch(() => navigator.serviceWorker.register('/sw.js', { scope: '/' }))
+          .catch(() => navigator.serviceWorker.register(swPath))
+          .then((reg) => {
+            if (!reg) return;
+            console.log('[BiharFast Studio] Offline Service Worker registered:', reg.scope);
+            const badge = document.getElementById('headerOfflineBadge');
+            const text = document.getElementById('headerOfflineText');
+            if (badge && text) {
+              badge.classList.remove('is-offline');
+              text.textContent = 'Offline Ready';
+              badge.title = 'BiharFast Studio is 100% cached & works offline without internet';
+            }
+          })
+          .catch((err) => console.warn('[BiharFast Studio] SW registration failed:', err));
+      });
+
+      // Live online/offline status detection
+      const updateOnlineStatus = () => {
+        const badge = document.getElementById('headerOfflineBadge');
+        const text = document.getElementById('headerOfflineText');
+        const heroBadge = document.getElementById('statusBadgeOfflineText');
+        if (!navigator.onLine) {
+          if (badge) badge.classList.add('is-offline');
+          if (text) text.textContent = 'Working Offline';
+          if (heroBadge) heroBadge.textContent = 'Working Offline (No Internet)';
+        } else {
+          if (badge) badge.classList.remove('is-offline');
+          if (text) text.textContent = 'Offline Ready';
+          if (heroBadge) heroBadge.textContent = '100% Offline - No Upload';
+        }
+      };
+
+      window.addEventListener('online', updateOnlineStatus);
+      window.addEventListener('offline', updateOnlineStatus);
+    }
+  </script>
+</body>
+</html>
