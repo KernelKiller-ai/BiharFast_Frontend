@@ -1,6 +1,28 @@
 {
-  "cleanUrls": false,
+  "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/tools/photo-resizer",
+      "destination": "/tools/passport-photo-maker",
+      "permanent": true
+    },
+    {
+      "source": "/kyp-bihar",
+      "destination": "/tools/image-compressor-20kb",
+      "permanent": true
+    },
+    {
+      "source": "/rtps-bihar",
+      "destination": "/tools/passport-photo-maker",
+      "permanent": true
+    },
+    {
+      "source": "/post/:slug*",
+      "destination": "/tools/studio",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/sw.js",
