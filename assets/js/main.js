@@ -1,53 +1,42 @@
 const form = document.getElementById('idea-request-form');
 const statusMessage = document.getElementById('form-status');
 const submitButton = document.getElementById('submit-button');
-const whatsappButton = document.getElementById('whatsapp-button');
 
-if (form && statusMessage && submitButton && whatsappButton) {
+if (form && statusMessage && submitButton) {
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
 
     const originalLabel = submitButton.innerHTML;
     submitButton.disabled = true;
-    submitButton.textContent = 'Bhej rahe hain…';
+    submitButton.textContent = 'Sending…';
     statusMessage.className = 'form-status';
     statusMessage.textContent = '';
 
     try {
+      const payload = Object.fromEntries(new FormData(form).entries());
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        body: new FormData(form)
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify(payload)
       });
       const result = await response.json();
       if (!response.ok || !result.success) {
-        throw new Error(result.message || 'Sujhav abhi nahi bheja ja saka. Thodi der baad dobara koshish karein.');
+        throw new Error(result.message || 'Unable to submit suggestion right now. Please try again shortly.');
       }
       statusMessage.classList.add('is-success');
-      statusMessage.textContent = 'Shukriya! Aapka sujhav mil gaya hai.';
+      statusMessage.textContent = 'Thank you! Your suggestion has been received.';
       form.reset();
     } catch (error) {
       statusMessage.classList.add('is-error');
-      statusMessage.textContent = error.message || 'Network mein dikkat hui. Apna internet check karke dobara koshish karein.';
+      statusMessage.textContent = error.message || 'Network error. Please check your connection or email devanuragai@gmail.com.';
     } finally {
       submitButton.disabled = false;
       submitButton.innerHTML = originalLabel;
     }
-  });
-
-  whatsappButton.addEventListener('click', () => {
-    if (!form.reportValidity()) return;
-    const category = document.getElementById('category').value;
-    const district = document.getElementById('district').value.trim();
-    const idea = document.getElementById('idea').value.trim();
-    const message = [
-      'Namaste BiharFast! Mera ek sujhav hai:',
-      '',
-      `Category: ${category}`,
-      district ? `Zila: ${district}` : '',
-      `Idea / Problem: ${idea}`
-    ].filter(Boolean).join('\n');
-    window.open(`https://wa.me/916200554191?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   });
 }
 
@@ -57,7 +46,7 @@ const primaryNav = document.querySelector('[data-primary-nav]');
 if (menuToggle && primaryNav) {
   const setMenuOpen = (isOpen) => {
     menuToggle.setAttribute('aria-expanded', String(isOpen));
-    menuToggle.setAttribute('aria-label', isOpen ? 'Menu band karein' : 'Menu kholein');
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
     primaryNav.classList.toggle('is-open', isOpen);
   };
 

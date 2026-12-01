@@ -75,15 +75,23 @@
         <li><strong>Preset Requests:</strong> Share the official portal or country name along with the required pixel dimensions, DPI, and KB limit.</li>
       </ul>
 
-      <h2>Quick Email Draft Form</h2>
-      <p style="font-size:0.88rem; color:var(--muted);">This form validates your message locally in your browser and opens a pre-filled email draft to <code>devanuragai@gmail.com</code> (no third-party form trackers).</p>
+      <h2>Send a Direct Message</h2>
+      <p style="font-size:0.88rem; color:var(--muted);">Submit your inquiry directly below or email <code>devanuragai@gmail.com</code> anytime.</p>
 
-      <form id="contactMailForm" class="idea-form" style="margin-top:14px;">
+      <form id="contactMailForm" class="idea-form" action="https://api.web3forms.com/submit" method="POST" style="margin-top:14px;">
+        <input type="hidden" name="access_key" value="51ea40f2-b38a-467a-808f-e6294253d82f">
+        <input type="hidden" name="subject" value="New BF Studio Support / Contact Message">
+        <input type="hidden" name="from_name" value="BF Studio Contact Page">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off">
+
         <label for="contactName">Your Name <span class="required-mark">*</span></label>
-        <input id="contactName" type="text" required placeholder="e.g. Alex Taylor" autocomplete="name">
+        <input id="contactName" name="name" type="text" required placeholder="e.g. Alex Taylor" autocomplete="name">
+
+        <label for="contactEmail">Your Email <span class="required-mark">*</span></label>
+        <input id="contactEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
 
         <label for="contactTopic">Inquiry Type <span class="required-mark">*</span></label>
-        <select id="contactTopic" required>
+        <select id="contactTopic" name="topic" required>
           <option value="Feature / Preset Request">Feature / Preset Request</option>
           <option value="Bug Report">Bug Report</option>
           <option value="Privacy / Legal Inquiry">Privacy / Legal Inquiry</option>
@@ -91,9 +99,9 @@
         </select>
 
         <label for="contactMsg">Message <span class="required-mark">*</span></label>
-        <textarea id="contactMsg" rows="4" required placeholder="Describe your question, preset specification, or issue..."></textarea>
+        <textarea id="contactMsg" name="message" rows="4" required placeholder="Describe your question, preset specification, or issue..."></textarea>
 
-        <button type="submit" class="button button-primary submit-button">Open Email Draft →</button>
+        <button type="submit" id="contactSubmitBtn" class="button button-primary submit-button">Send Message →</button>
         <p id="contactFormStatus" class="form-status" role="status" aria-live="polite"></p>
       </form>
 
@@ -130,20 +138,44 @@
 
     const form = document.getElementById('contactMailForm');
     const statusEl = document.getElementById('contactFormStatus');
-    if (form) {
-      form.addEventListener('submit', (e) => {
+    const submitBtn = document.getElementById('contactSubmitBtn');
+    if (form && statusEl && submitBtn) {
+      form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const name = document.getElementById('contactName').value.trim();
-        const topic = document.getElementById('contactTopic').value;
-        const msg = document.getElementById('contactMsg').value.trim();
-        if (!name || !msg) {
-          statusEl.textContent = 'Please fill in both your name and message.';
-          return;
+        if (!form.reportValidity()) return;
+
+        const origLabel = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+        statusEl.className = 'form-status';
+        statusEl.textContent = '';
+
+        try {
+          const payload = Object.fromEntries(new FormData(form).entries());
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json();
+          if (!res.ok || !data.success) {
+            throw new Error(data.message || 'Unable to send message right now.');
+          }
+          statusEl.classList.add('is-success');
+          statusEl.textContent = 'Message sent! We will reply within 24–48 hours.';
+          form.reset();
+        } catch (err) {
+          statusEl.classList.add('is-error');
+          statusEl.textContent = !navigator.onLine
+            ? 'You appear to be offline. Please email devanuragai@gmail.com directly when connected.'
+            : (err.message || 'Could not send message. Please email devanuragai@gmail.com directly.');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = origLabel;
         }
-        const subject = encodeURIComponent(`[BF Studio] ${topic} - ${name}`);
-        const body = encodeURIComponent(`Name: ${name}\nTopic: ${topic}\n\nMessage:\n${msg}`);
-        statusEl.textContent = 'Opening your email client to send to devanuragai@gmail.com...';
-        window.location.href = `mailto:devanuragai@gmail.com?subject=${subject}&body=${body}`;
       });
     }
   </script>
